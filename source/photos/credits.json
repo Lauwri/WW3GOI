@@ -1,0 +1,940 @@
+{
+"88884381": {
+"sp": "Vaccinium myrtillus",
+"by": "Dag Endresen",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"82025054": {
+"sp": "Vaccinium myrtillus",
+"by": "Maxim Shashkov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"65349464": {
+"sp": "Vaccinium vitis-idaea",
+"by": "Sandy Rae",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"91060987": {
+"sp": "Vaccinium vitis-idaea",
+"by": "Matt Pilkington",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"4949961": {
+"sp": "Vaccinium oxycoccos",
+"by": "Wouter Koch",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"89408907": {
+"sp": "Vaccinium oxycoccos",
+"by": "Марина Садыкова",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"9818743": {
+"sp": "Vaccinium uliginosum",
+"by": "Wouter Koch",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"46358562": {
+"sp": "Vaccinium uliginosum",
+"by": "Niklas Wahlberg",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"88342572": {
+"sp": "Rubus chamaemorus",
+"by": "Charlotte Kirchner",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"87567620": {
+"sp": "Rubus chamaemorus",
+"by": "Cilla Moerman",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"9030278": {
+"sp": "Rubus idaeus",
+"by": "Dag Endresen",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"69929123": {
+"sp": "Rubus idaeus",
+"by": "Michael Hansen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"80308753": {
+"sp": "Fragaria vesca",
+"by": "Niklas Wahlberg",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"73946731": {
+"sp": "Fragaria vesca",
+"by": "Angelika Baumann",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"26414688": {
+"sp": "Empetrum nigrum",
+"by": "Wolfgang Jauch",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"89036409": {
+"sp": "Empetrum nigrum",
+"by": "Rukaya Johaadien",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"50693861": {
+"sp": "Sorbus aucuparia",
+"by": "Peter Andersen",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"67769639": {
+"sp": "Sorbus aucuparia",
+"by": "Stephen James McWilliam",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"48147697": {
+"sp": "Rosa canina",
+"by": "T. Pedro Hafermann",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"77834672": {
+"sp": "Rosa canina",
+"by": "Alexis Tinker-Tsavalas",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"56799738": {
+"sp": "Rosa rugosa",
+"by": "acaciajoe",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"74120301": {
+"sp": "Rosa rugosa",
+"by": "Michael Hansen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"23066667": {
+"sp": "Hippophae rhamnoides",
+"by": "Paul Braun",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"89218351": {
+"sp": "Hippophae rhamnoides",
+"by": "Stephen James McWilliam",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"54885227": {
+"sp": "Urtica dioica",
+"by": "Stephen James McWilliam",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"44349473": {
+"sp": "Urtica dioica",
+"by": "Christoph M.",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"36560991": {
+"sp": "Taraxacum officinale",
+"by": "schnglack",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"48034534": {
+"sp": "Taraxacum officinale",
+"by": "Alexis Tinker-Tsavalas",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"84148325": {
+"sp": "Aegopodium podagraria",
+"by": "Alexis Tinker-Tsavalas",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"77088239": {
+"sp": "Aegopodium podagraria",
+"by": "Katrin Ellmaier",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"44411961": {
+"sp": "Chamaenerion angustifolium",
+"by": "Holger Huenermund",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"87082904": {
+"sp": "Chamaenerion angustifolium",
+"by": "Виктор",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"63919874": {
+"sp": "Rumex acetosa",
+"by": "Robert H. Wardell",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"76072101": {
+"sp": "Rumex acetosa",
+"by": "Robert H. Wardell",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"53879521": {
+"sp": "Typha latifolia",
+"by": "helmlingen.net",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"48760031": {
+"sp": "Typha latifolia",
+"by": "Daria Melnikova",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"63200466": {
+"sp": "Allium ursinum",
+"by": "Patrick Hacker",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"39213981": {
+"sp": "Allium ursinum",
+"by": "kitbeard",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"87398395": {
+"sp": "Betula pubescens",
+"by": "Cilla Moerman",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"82482437": {
+"sp": "Betula pubescens",
+"by": "Donald Davesne",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"59116533": {
+"sp": "Betula pendula",
+"by": "anbalemans",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"54525097": {
+"sp": "Betula pendula",
+"by": "Letizia Weichgrebe",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"39530795": {
+"sp": "Pinus sylvestris",
+"by": "Jessica Barlow",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"44186420": {
+"sp": "Pinus sylvestris",
+"by": "Yuliana Leshchenko",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"80119070": {
+"sp": "Picea abies",
+"by": "Alina Bryleva",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"55190061": {
+"sp": "Picea abies",
+"by": "Tina Ellegaard Poulsen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"22320441": {
+"sp": "Juniperus communis",
+"by": "Kyle Copas",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"52124351": {
+"sp": "Juniperus communis",
+"by": "Paulius Rupšas",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"85876358": {
+"sp": "Plantago major",
+"by": "Stephen James McWilliam",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"68407074": {
+"sp": "Plantago major",
+"by": "Scott Shanks",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"33681151": {
+"sp": "Stellaria media",
+"by": "Daniel Cahen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"38901017": {
+"sp": "Stellaria media",
+"by": "Damiano Oldoni",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"80229874": {
+"sp": "Cetraria islandica",
+"by": "Giedrius Markevičius",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"70184819": {
+"sp": "Cetraria islandica",
+"by": "Pentti Impiö",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"74318788": {
+"sp": "Oxalis acetosella",
+"by": "Michael Hansen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"68182992": {
+"sp": "Oxalis acetosella",
+"by": "Natalya Ivanova",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"80961371": {
+"sp": "Achillea millefolium",
+"by": "Vicky Kleanthous",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"64920747": {
+"sp": "Achillea millefolium",
+"by": "Валя Айникеева",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"43014330": {
+"sp": "Chenopodium album",
+"by": "undomiel",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"53813772": {
+"sp": "Chenopodium album",
+"by": "Alexis Tinker-Tsavalas",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"82187816": {
+"sp": "Filipendula ulmaria",
+"by": "Natalya Ivanova",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"9912629": {
+"sp": "Filipendula ulmaria",
+"by": "Annika Lindqvist",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"80080576": {
+"sp": "Cicuta virosa",
+"by": "Eugene Popov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"81994871": {
+"sp": "Cicuta virosa",
+"by": "Nikita Lavrenov",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"20574270": {
+"sp": "Conium maculatum",
+"by": "Daniel Cahen",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"81207449": {
+"sp": "Conium maculatum",
+"by": "Christoph Harwood",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"74771246": {
+"sp": "Convallaria majalis",
+"by": "Victoria Lazareva",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"52950911": {
+"sp": "Convallaria majalis",
+"by": "Dmitry Kulakov",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"86007508": {
+"sp": "Paris quadrifolia",
+"by": "Maxim Shashkov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"73060132": {
+"sp": "Paris quadrifolia",
+"by": "Skjold Søndergaard",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"74979763": {
+"sp": "Daphne mezereum",
+"by": "Patrycja Wira",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"82187518": {
+"sp": "Daphne mezereum",
+"by": "Natalya Ivanova",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"88416686": {
+"sp": "Actaea spicata",
+"by": "agujaceratops",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"77401789": {
+"sp": "Actaea spicata",
+"by": "Maxim Shashkov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"72750891": {
+"sp": "Aconitum napellus",
+"by": "Neil Smith",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"82542519": {
+"sp": "Aconitum napellus",
+"by": "Lucille Schmitz",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"45992827": {
+"sp": "Digitalis purpurea",
+"by": "Rafael Medina",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"43994604": {
+"sp": "Digitalis purpurea",
+"by": "Daniel Das",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"74245213": {
+"sp": "Heracleum mantegazzianum",
+"by": "Dr. Nasser Halaweh",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"79447187": {
+"sp": "Heracleum mantegazzianum",
+"by": "Angelika Baumann",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"86655522": {
+"sp": "Lonicera xylosteum",
+"by": "Kryštof Boura",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"69602794": {
+"sp": "Lonicera xylosteum",
+"by": "Felicia Seichter",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"53790535": {
+"sp": "Solanum dulcamara",
+"by": "Vladimir",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"88219332": {
+"sp": "Solanum dulcamara",
+"by": "Daniel Cahen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"18335590": {
+"sp": "Calla palustris",
+"by": "Kyle Copas",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"49885993": {
+"sp": "Calla palustris",
+"by": "Георгий Виноградов (Georgy Vinogradov)",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"52203906": {
+"sp": "Taxus baccata",
+"by": "Dr. Nasser Halaweh",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"63563469": {
+"sp": "Taxus baccata",
+"by": "John Proctor",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"28754721": {
+"sp": "Cantharellus cibarius",
+"by": "Markus Krieger",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"47863097": {
+"sp": "Cantharellus cibarius",
+"by": "abogomazova",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"54871832": {
+"sp": "Craterellus tubaeformis",
+"by": "Skjold Søndergaard",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"88226893": {
+"sp": "Craterellus tubaeformis",
+"by": "Natalya Ivanova",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"31217869": {
+"sp": "Boletus edulis",
+"by": "Barry Walter",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"53573351": {
+"sp": "Boletus edulis",
+"by": "Markus Krieger",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"53045841": {
+"sp": "Craterellus cornucopioides",
+"by": "preinzi",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"50541092": {
+"sp": "Craterellus cornucopioides",
+"by": "relet",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"90065224": {
+"sp": "Hydnum repandum",
+"by": "Denis Otkydach",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"4791792": {
+"sp": "Hydnum repandum",
+"by": "Wouter Koch",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"59382657": {
+"sp": "Albatrellus ovinus",
+"by": "Eugene Popov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"88695381": {
+"sp": "Albatrellus ovinus",
+"by": "Markus Krieger",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"53962199": {
+"sp": "Suillus luteus",
+"by": "Eugene Popov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"74182903": {
+"sp": "Suillus luteus",
+"by": "Rina Chen",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"54061556": {
+"sp": "Lactarius deliciosus",
+"by": "Eugene Popov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"52766584": {
+"sp": "Lactarius deliciosus",
+"by": "Peter Gabler",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"53573042": {
+"sp": "Lactarius deterrimus",
+"by": "Dorte Stokholm",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"55434841": {
+"sp": "Lactarius deterrimus",
+"by": "Tina Ellegaard Poulsen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"231111112": {
+"sp": "Amanita virosa",
+"by": "muukalainen",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"308686616": {
+"sp": "Amanita virosa",
+"by": "wkee4ager",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"154208771": {
+"sp": "Amanita phalloides",
+"by": "A. Johann",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"30698850": {
+"sp": "Amanita phalloides",
+"by": "Eugene Popov",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"153177529": {
+"sp": "Cortinarius rubellus",
+"by": "Mandy Hackney",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"152223169": {
+"sp": "Cortinarius rubellus",
+"by": "melianie_max_and_asker",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"5722288": {
+"sp": "Galerina marginata",
+"by": "Paul Cook",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"58918774": {
+"sp": "Galerina marginata",
+"by": "T. Pedro Hafermann",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"34215523": {
+"sp": "Gyromitra esculenta",
+"by": "Christian Kahle",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"72937648": {
+"sp": "Gyromitra esculenta",
+"by": "Maxim Shashkov",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"86742568": {
+"sp": "Amanita muscaria",
+"by": "Denis Otkydach",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"24998039": {
+"sp": "Amanita muscaria",
+"by": "liam1294",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"13767240": {
+"sp": "Paxillus involutus",
+"by": "Thea Chesney",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"54069440": {
+"sp": "Paxillus involutus",
+"by": "bogsuckers",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"80419307": {
+"sp": "Hygrophoropsis aurantiaca",
+"by": "Sandy Rae",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"58471938": {
+"sp": "Hygrophoropsis aurantiaca",
+"by": "T. Pedro Hafermann",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"90045798": {
+"sp": "Tylopilus felleus",
+"by": "Valeri Golub",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"50698851": {
+"sp": "Tylopilus felleus",
+"by": "Peter Gabler",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"67344698": {
+"sp": "Vipera berus",
+"by": "Tina Ellegaard Poulsen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"82474739": {
+"sp": "Vipera berus",
+"by": "tim-f",
+"lic": "CC0",
+"w": 420,
+"h": 340
+},
+"76405528": {
+"sp": "Natrix natrix",
+"by": "ajott",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"82666341": {
+"sp": "Natrix natrix",
+"by": "Peter Gabler",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"80844393": {
+"sp": "Ixodes ricinus",
+"by": "Patrick Hacker",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"41338399": {
+"sp": "Ixodes ricinus",
+"by": "mister_bumble",
+"lic": "CC0",
+"w": 360,
+"h": 440
+},
+"70314883": {
+"sp": "Fomes fomentarius",
+"by": "Natalya Ivanova",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+},
+"71590458": {
+"sp": "Fomes fomentarius",
+"by": "Maxim Shashkov",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"62193199": {
+"sp": "Anthriscus sylvestris",
+"by": "Paul Cook",
+"lic": "CC-BY",
+"w": 360,
+"h": 440
+},
+"34228722": {
+"sp": "Anthriscus sylvestris",
+"by": "Daniel Cahen",
+"lic": "CC-BY",
+"w": 420,
+"h": 340
+}
+}

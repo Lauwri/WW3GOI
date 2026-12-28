@@ -1,0 +1,38 @@
+@page{size:A4;margin:17mm 15mm 18mm 19mm;@bottom-center{content:counter(page);font:9pt "Liberation Sans",Arial,sans-serif}@top-right{content:string(ch);font:8.5pt "Liberation Sans",Arial,sans-serif;color:#444}}
+@page:left{margin:17mm 19mm 18mm 15mm;@top-right{content:none}@top-left{content:string(ch);font:8.5pt "Liberation Sans",Arial,sans-serif;color:#444}}
+@page:first{@bottom-center{content:none}@top-right{content:none}}
+body{font:9.6pt/1.42 "Liberation Sans","DejaVu Sans",Arial,sans-serif;color:#000;margin:0}
+.cover{padding-top:70mm}.cover h1{font-size:36pt;margin:0;line-height:1.1}.cover .sub{font-size:15pt;margin:4mm 0 20mm}.em{border:1.2pt solid #8d1c10;padding:3mm;color:#8d1c10;font-weight:bold;font-size:12pt}
+a{color:inherit;text-decoration:none}a.pg::after{content:target-counter(attr(href),page)}
+section.ch{break-before:page}section.ch>h1{font-size:21pt;line-height:1.15;margin:0 0 5mm;border-bottom:2pt solid #1f4a3c;padding-bottom:2mm;string-set:ch content();bookmark-level:1}
+.num{margin-right:2mm;color:#1f4a3c}
+h2{font-size:12.6pt;margin:6mm 0 1.5mm;break-after:avoid;bookmark-level:2}h3{font-size:10.6pt;margin:0 0 .5mm;bookmark-level:none;break-after:avoid}
+p{margin:1.4mm 0;orphans:2;widows:2}ul,ol{margin:1.4mm 0;padding-left:5.5mm}li{margin:.6mm 0}
+table{border-collapse:collapse;width:100%;font-size:8.8pt;margin:2mm 0}th,td{border:.4pt solid #888;padding:1mm 1.6mm;text-align:left;vertical-align:top}th{background:#ecebe4}th:empty{padding:0;border:0}tr{break-inside:avoid}
+code{font-family:"DejaVu Sans Mono";font-size:8.6pt;font-weight:bold}
+.warn{border:1pt solid #8d1c10;background:#f8ebe8;padding:1mm 3mm;margin:2.5mm 0;break-inside:avoid}.warn::before{content:"WARNING";font-weight:bold;color:#8d1c10}
+.card{border:1.4pt solid #8d1c10;border-radius:2mm;padding:0 4mm 2mm;margin:4mm 0;break-inside:avoid}.card h2{margin-top:3mm}
+figure{margin:3mm 0;break-inside:avoid}figure svg{width:125mm;height:auto;display:block}figcaption{font-size:8.6pt;color:#333;margin-top:1mm}
+.sp{display:block;overflow:hidden;border-top:.4pt solid #999;padding:2.2mm 0;break-inside:avoid}.sp .ph{width:62mm;float:left;margin-right:4mm;white-space:nowrap;font-size:0}.sp img{width:30mm;height:34mm;object-fit:cover;margin-right:1mm}.sp p{margin:.7mm 0}
+.lat{color:#333}.v{font-size:8pt;border:.8pt solid #000;padding:0 1.4mm;border-radius:1mm}.v.deadly{background:#8d1c10;color:#fff;border-color:#8d1c10}.v.poison,.v.hazard{color:#8d1c10;border-color:#8d1c10}.v.caution{color:#5f4300;border-color:#5f4300}.v.edible,.v.useful,.v.harmless{color:#1d4d26;border-color:#1d4d26}
+#directory nav{columns:2;column-gap:8mm;font-size:8.8pt}#directory ul{list-style:none;padding:0;margin:0 0 1.5mm}#directory li{margin:0}#directory .part{font-size:11pt;font-weight:bold;margin:3mm 0 1mm;break-after:avoid}
+#directory a{display:block}#directory .tch{font-weight:bold;break-after:avoid}#directory a::after{content:leader(".") target-counter(attr(href),page)}
+.idx{columns:3;column-gap:6mm;font-size:8pt;line-height:1.3}.idx h3{margin:2.5mm 0 .5mm;font-size:11pt}.idx p{margin:0;padding-left:3mm;text-indent:-3mm}
+.idx a{font-size:0}.idx a::after{font-size:8pt;content:target-counter(attr(href),page)}
+.credits{columns:2;font-size:7.6pt}.credits p{margin:0}
+
+.sp>div:last-child{margin-left:66mm}.checks{list-style:none;padding:0;columns:3}.checks li{margin:.4mm 0}
+
+.sec>p:has(+.sp){break-after:avoid}
+#s26-7{break-before:page}
+#s26-7 td:first-child{width:42%}
+#s26-7 td{height:6mm}
+#s27-5 p{break-inside:avoid}
+#s1-4{break-before:page}
+#s13-7 h3{margin-top:4mm}
+#s1-1,#s1-2,#s1-3{line-height:1.32}
+#s1-1 h2,#s1-2 h2,#s1-3 h2{margin-top:3mm}
+#s1-3 td{padding:.75mm 1.4mm}
+#s13-10,#s24-9,#s7-9,#s20-4{break-inside:avoid}
+#community,#tools,#skills{line-height:1.34}
+#community h2,#tools h2,#skills h2{margin-top:4mm}
