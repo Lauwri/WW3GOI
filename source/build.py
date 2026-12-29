@@ -1,39 +1,48 @@
 #!/usr/bin/env python3
 """Build the survival guide. Needs pandoc and `pip install weasyprint`. Run: python3 build.py OUTDIR"""
 import tempfile
-import re,glob,json,base64,html,subprocess,sys,os,unicodedata
+from lxml import html as dom
+import re,glob,html,subprocess,sys,os,unicodedata
 from collections import defaultdict
 here=os.path.dirname(os.path.abspath(__file__));os.chdir(here);sys.path.insert(0,here)
 from figs import F
 out=sys.argv[1];os.makedirs(out,exist_ok=True)
+from edition import EDITION, READERS, check_headings
 TITLE='Without Civilisation';SUB='An offline guide to survival, health, food and rebuilding'
 picks={l.split(':')[0]:l.split(':')[1].split() for l in open('picks.txt') if ':' in l}
-cred=json.load(open('photos/credits.json'))
+
 esc=html.escape
 def md(t,inline=False):
     r=subprocess.run(['pandoc','-f','markdown-auto_identifiers-smart-task_lists+pipe_tables','-t','html5','--wrap=none'],input=t,capture_output=True,text=True,check=True).stdout
     return re.sub(r'^<p>(.*)</p>\s*$',r'\1',r.strip(),flags=re.S) if inline else r
-V=dict(deadly='DEADLY',poison='POISONOUS',caution='WITH CARE',edible='EDIBLE',useful='USEFUL',harmless='HARMLESS',hazard='HAZARD')
+V=dict(deadly='DEADLY',poison='POISONOUS',caution='CAUTION',edible='CAUTION',useful='MATERIAL',harmless='OBSERVE',hazard='HAZARD')
 LAB={'deadly':('Marks','Effect','Mix-ups'),'poison':('Marks','Effect','Mix-ups'),'hazard':('Marks','What to do','Mix-ups'),'harmless':('Marks','Note','Mix-ups')}
 index=defaultdict(list);figs_used=[]
 def slug(s): return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()).strip('-')
 def inl(t): return re.sub(r'\*(.+?)\*',r'<em>\1</em>',re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',esc(t,quote=False)))
 def species(line,loc):
-    p=[x.strip() for x in line.split('|')]+['']*3
+    p=[x.strip() for x in line.split('|')]
+    if len(p)!=7: raise ValueError(f'Invalid species entry in {loc}: {p[0]}')
     lat,en,fi,v,ident,use,mix=p[:7];sid='sp-'+slug(lat)
-    lab=LAB.get(v,('Marks','Use','Mix-ups'))
-    ims=''.join(f'<img src="data:image/jpeg;base64,{base64.b64encode(open(f"photos/{i}.jpg","rb").read()).decode()}" width="{cred[i]["w"]}" height="{cred[i]["h"]}" alt="{esc(en)} ({esc(lat)}). Photo: {esc(cred[i]["by"])}, {cred[i]["lic"]}">' for i in picks[lat])
+    lab=LAB.get(v,('Traits','Notes','Mix-ups'))
     for t in [x.strip() for x in en.split(',')]: index[t.lower() if t not in('Iceland moss','Norway spruce','Scots pine','Japanese rose','Herb Paris') else t].append((sid,loc))
     for t in [x.strip() for x in fi.split(',')]: index[t+' (Finnish)'].append((sid,loc))
     index[lat].append((sid,loc))
     b=''.join(f'<p><strong>{l}:</strong> {inl(x)}</p>' for l,x in zip(lab,(ident,use,mix)) if x)
-    return f'<div class="sp" id="{sid}"><div class="ph">{ims}</div><div><h3>{esc(en)} <span class="v {v}">{V[v]}</span></h3><p class="lat"><em>{esc(lat)}</em>, in Finnish <span lang="fi">{esc(fi)}</span></p>{b}</div></div>'
+    return f'<div class="sp" id="{sid}"><div><h3>{esc(en)} <span class="v {v}">{V[v]}</span></h3><p class="lat"><em>{esc(lat)}</em>, in Finnish <span lang="fi">{esc(fi)}</span></p>{b}</div></div>'
 chapters=[]
 files=sorted(glob.glob('src/[0-9]*.md'))
 allsec=set()
+check_headings(files)
+check_keys=set()
 for n,f in enumerate(files,1):
     k=len(re.findall(r'^## ',open(f).read(),flags=re.M));allsec|={f'{n}.{i}' for i in range(1,k+1)}
 def refs(h):
+    # Do not rewrite link titles, URLs, markup, numeric units or SVG attributes.
+    parts=re.split(r'(<a\b[^>]*>.*?</a>|<svg\b.*?</svg>|<[^>]+>)',h,flags=re.S)
+    return ''.join(t if i%2 else link_text(t) for i,t in enumerate(parts))
+
+def link_text(h):
     lk=lambda m:f'<a href="#s{m.replace(".","-")}">{m}</a>' if m in allsec else m
     h=re.sub(r'(?<=\()((?:\d{1,2}\.\d{1,2})(?:, \d{1,2}\.\d{1,2})*)(?=\))',lambda m:', '.join(lk(x) for x in m[1].split(', ')),h)
     h=re.sub(r'((?:[Ss]ee|[Ss]ections?|Details:|Bite:|Removal:|dose in|sources in|the sources in|listed in|and|\(ash water|ash water) )(\d{1,2}\.\d{1,2})(?![\d%]| (?:°|m|k|l|cm|g))',lambda m:m[1]+lk(m[2]) if m[2] in allsec and not m[1].startswith('and') or (m[1].startswith('and') and 'ection' in h[max(0,m.start()-14):m.start()]) else m[0],h)
@@ -59,9 +68,11 @@ for n,f in enumerate(files,1):
             a,c=[x.strip() for x in mm[1].split('|')];figs_used.append(a);return hold(f'<figure>{F[a]}<figcaption>{inl(c)}</figcaption></figure>')
         rest=re.sub(r'^@fig: (.*)$',fig,rest,flags=re.M)
         rest=re.sub(r'^@sp: (.*)$',lambda mm:hold(species(mm[1],loc)),rest,flags=re.M)
-        if '@credits' in rest:
-            c='<p>All photographs come from iNaturalist open data. They were resized and cropped. CC-BY licence text: creativecommons.org/licenses/by/4.0. The CC0 photos are in the public domain. The number identifies the photo: inaturalist.org/photos/number.</p><div class="credits">'+''.join(f'<p><em>{sp}</em>: '+'; '.join(f'{esc(cred[i]["by"])} ({cred[i]["lic"]}, {i})' for i in v)+'</p>' for sp,v in sorted(picks.items()))+'</div>'
-            rest=rest.replace('@credits',hold(c))
+        if '@warning ' in rest:
+            rest=rest.replace('@warning ', '')
+            alert=re.search(r'^\*\*Finnish public warning\.\*\*.*$',rest,re.M)
+            if not alert: raise ValueError('Missing public warning')
+            rest=rest[:alert.start()]+hold('<p class="public-warning">'+inl(alert[0])+'</p>')+rest[alert.end():]
         # lists directly after a table row or a paragraph need a blank line
         rest=re.sub(r'^- (☐.*)$',lambda m:'\n'.join('- CHKBOX '+x.strip() for x in m[1].split('☐') if x.strip()),rest,flags=re.M)
         lines=[];prev=''
@@ -71,13 +82,17 @@ for n,f in enumerate(files,1):
             lines.append(ln);prev=ln
         h=md('\n'.join(lines))
         h=re.sub(r'<ul>(?=\s*<li>CHKBOX)','<ul class="checks">',h).replace('CHKBOX','☐')
-        # Keep pre-revision checklist positions when adding new items.
-        for label,key in [('Food thermometer','food-temp'),('Fridge and freezer thermometers','cold-temp')]:
-            h=h.replace(f'<li>☐ {label}</li>',f'<li data-check-id="{key}">☐ {label}</li>')
+        def checklist(match):
+            tag,label=match.groups()
+            key=slug(dom.fromstring('<div>'+label+'</div>').text_content())
+            if not key or key in check_keys: raise ValueError(f'Missing or duplicate checklist key {key}')
+            check_keys.add(key)
+            return f'<{tag} data-check-id="{key}">☐ {label}</{tag}>'
+        h=re.sub(r'<(li|td)>☐\s*(.*?)</\1>',checklist,h)
         h=h.replace('<table','<div class="tw"><table').replace('</table>','</table></div>')
         h=re.sub(r'<colgroup>.*?</colgroup>','',h,flags=re.S)
         h=refs(h)
-        h=re.sub(r'<p>HOLD(\d+)HOLD</p>',lambda mm:refs(blocks[int(mm[1])]) if 'base64' not in blocks[int(mm[1])] else blocks[int(mm[1])],h)
+        h=re.sub(r'<p>HOLD(\d+)HOLD</p>',lambda mm:refs(blocks[int(mm[1])]),h)
         S.append(dict(id=sid,loc=loc,h=head,html=h,card=card,keys=keys))
     chapters.append(dict(n=n,id=idd,title=title,part=part,S=S,intro=md(intro) if intro else ''))
 unused=set(F)-set(figs_used);assert not unused,unused
@@ -90,7 +105,7 @@ def toc(det):
         if det: o+=f'<details><summary><a href="#{c["id"]}"><span class="num">{c["n"]}</span> {c["title"]}</a></summary><ul class="sub">{sub}</ul></details>'
         else: o+=f'<div class="tc"><a class="tch" href="#{c["id"]}"><span class="num">{c["n"]}</span> {c["title"]}</a><ul class="sub">{sub}</ul></div>'
     return o+'<p class="part"><a href="#index">Index A to Z</a></p>'
-def key(t): return (unicodedata.normalize('NFKD',t).encode('ascii','ignore').decode().lower().lstrip('"(7- '),t)
+def key(t): return (unicodedata.normalize('NFKD',t).encode('ascii','ignore').decode().lower().lstrip('"(- '),t)
 def idx():
     o='';cur='';L=[]
     merged={}
@@ -100,7 +115,7 @@ def idx():
     low={}
     for t in list(merged):
         l=t.lower()
-        if l in low: 
+        if l in low:
             [merged[low[l]].append(x) for x in merged.pop(t) if x[1] not in [y[1] for y in merged[low[l]]]]
         else: low[l]=t
     for t in sorted(merged,key=key):
@@ -118,14 +133,15 @@ def card_link(s):
     title=s["h"].removeprefix("Quick card: ")
     return f'<a href="#{s["id"]}">{esc(title[:1].upper()+title[1:])}</a>'
 now='<div class="now">'+''.join(map(card_link,cards))+'</div>'
-cover=f'<div class="cover" id="top"><h1>{TITLE}</h1><p>{SUB}. For Finland and Northern Europe. Safety revision 2 · 29 December 2026.</p><h2>Emergency now?</h2><p>Call <strong>112</strong> for immediate danger. Give your location first.</p>{now}</div>'
+cover=f'<div class="cover" id="top"><h1>{TITLE}</h1><p>{SUB}. For Finland and Northern Europe. {EDITION}. AI-assisted, no professional sign-off (27.1).</p><h2>Emergency now?</h2><p>Call <strong>112</strong> for immediate danger. Give your location first.</p>{now}</div>'
 dirh=f'<section class="ch" id="directory"><h1>Directory</h1><nav aria-label="Directory">{toc(False)}</nav></section>'
 ixs=f'<section class="ch" id="index"><h1>Index A to Z</h1><p>Numbers are section numbers. Finnish and Latin names of plants, mushrooms and animals are included.</p>{ixh}</section>'
 css=open('style.css').read();js=open('app.js').read()
 ui='''<header class="bar"><a class="name" href="#top">Without Civilisation</a><button id="menu" class="js-only" type="button">Contents</button><input id="q" class="js-only" type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false"><a class="btn wide" href="#directory">Directory</a><a class="btn" href="#index">Index</a><button id="print" class="js-only" type="button">Print</button><button id="size" class="js-only wide" type="button" aria-label="Change text size">Aa</button><button id="theme" class="js-only wide" type="button">Dark/light</button></header><div id="res" hidden></div>
-<dialog id="pd"><h2>Print or save as PDF</h2><button id="pc" type="button">This chapter</button><button id="pk" type="button">Quick emergency cards</button><button id="pl" type="button">Checklists and tables</button><button id="pa" type="button">Whole guide</button><button id="pn" type="button">Whole guide without photos</button><button id="px" type="button">Cancel</button></dialog><dialog id="zoom" class="zoom"></dialog>'''
+<dialog id="pd"><h2>Print or save as PDF</h2><button id="pc" type="button">This chapter</button><button id="pk" type="button">Emergency cards and private form</button><button id="pl" type="button">Checklists and tables</button><button id="pa" type="button">Whole guide</button><button id="px" type="button">Cancel</button></dialog>'''
 page=lambda head,inner,scr:f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TITLE}: offline survival guide</title>{head}</head><body>{inner}{scr}</body></html>'
-H=page(f'<style>{css}</style>',f'{ui}<div class="wrap"><nav id="side" class="js-only" aria-label="Contents">{toc(True)}</nav><main>{cover}{dirh}{body}{ixs}</main></div>',f'<script>{js}</script>')
+assert len(check_keys)==body.count('☐'), 'Missing checklist keys'
+H=page(f'<style>{css}</style>',f'{ui}<div class="wrap"><nav id="side" class="js-only" aria-label="Contents">{toc(True)}</nav><main><p id="storage" role="status" hidden>Storage unavailable. Checks and settings may disappear when you close this file.</p><p id="legacy" hidden>Checklist items changed. Recheck all supplies before relying on your list.</p>{cover}{dirh}{body.replace("@reader", READERS["html"])}{ixs}</main></div>',f'<script>{js}</script>')
 open(f'{out}/survival-guide.html','w').write(H)
 print('html',round(len(H.encode())/1e6,2),'MB; index entries',ixn,'; sections',len(allsec))
 # link check
@@ -135,13 +151,13 @@ if 'html' in sys.argv: sys.exit()
 # print edition
 pcss=open('print.css').read()
 strip=lambda h:re.sub(r'<ul class="mini">.*?</ul>','',re.sub(r'<p class="az">.*?</p>','',h),flags=re.S)
-pc=f'<div class="cover"><h1>{TITLE}</h1><p class="sub">{SUB}</p><p>Printed edition. For Finland and Northern Europe.<br>Safety revision 2 · 29 December 2026</p><p class="em">Emergency in Finland and the EU — call 112. Quick cards begin on page <a class="pg" href="#s1-4"></a>.</p></div>'
+pc=f'<div class="cover"><h1>{TITLE}</h1><p class="sub">{SUB}</p><p>Printed edition. For Finland and Northern Europe.<br>{EDITION}<br>AI-assisted. No professional sign-off (27.1).</p><p class="em">Emergency in Finland and the EU — call 112. Quick cards begin on page <a class="pg" href="#s1-4"></a>.</p></div>'
 # Inside front cover of the printed edition: a form to fill in by hand.
 rule=lambda label:f'<p class="line">{label}</p>'
 pc+=('<div class="log"><h2>Hand-corrected edition and local verification log</h2>'
     +''.join(map(rule,['Date printed','Verified by (medical)','Verified by (plants and mushrooms)','Verified by (local conditions)','Local emergency meeting point','Local water source']))
     +'<h3>Corrections applied (date, section, change, initials)</h3>'+rule('')*14+'</div>')
-P=page(f'<style>{pcss}</style>',pc+dirh+strip(body)+strip(ixs).replace('Numbers are section numbers.','Numbers are page numbers.'),'')
+P=page(f'<style>{pcss}</style>',pc+dirh+strip(body).replace('@reader',READERS['print'])+strip(ixs).replace('Numbers are section numbers.','Numbers are page numbers.'),'')
 from weasyprint import HTML
 HTML(string=P).write_pdf(f'{out}/survival-guide-print-A4.pdf',jpeg_quality=70,optimize_images=False)
 # e-reader edition
@@ -150,24 +166,24 @@ E=re.sub(r'<div class="sec( card)?" id="([\w-]+)" data-k="[^"]*"><h2>',r'<div><h
 ex=re.sub(r'<section class="ch" id="index"><h1>','<section><h1 id="index">',strip(ixs))
 tmp=tempfile.TemporaryDirectory()
 work=tmp.name
-open(f'{work}/e.html','w').write(page('',E+ex,''));open(f'{work}/e.css','w').write('body{line-height:1.4}table{border-collapse:collapse}td,th{border:1px solid #999;padding:3px}.v{font-weight:bold;border:1px solid;padding:0 3px}.sp img{width:47%;height:auto}.sp{margin:1em 0}.num{margin-right:.4em}.warn{border:2px solid;padding:0 .6em}')
-subprocess.run(['pandoc',f'{work}/e.html','-f','html-smart','-o',f'{out}/survival-guide-ereader.epub','--css',f'{work}/e.css','--toc','--toc-depth=2','--metadata',f'title={TITLE}','--metadata','lang=en','--metadata','author=Claude and Codex (AI)','--split-level=1'],check=True)
+open(f'{work}/e.html','w').write(page('',E.replace('@reader',READERS['epub'])+ex,''));open(f'{work}/e.css','w').write('body{line-height:1.4}table{border-collapse:collapse}td,th{border:1px solid #999;padding:3px}.v{font-weight:bold;border:1px solid;padding:0 3px}.sp img{width:47%;height:auto}.sp{margin:1em 0}.num{margin-right:.4em}.warn{border:2px solid;padding:0 .6em}')
+subprocess.run(['pandoc',f'{work}/e.html','-f','html-smart','-o',f'{out}/survival-guide-ereader.epub','--css',f'{work}/e.css','--toc','--toc-depth=2','--metadata',f'title={TITLE} — {EDITION}','--metadata','lang=en','--metadata','author=Claude and Codex (AI)','--split-level=1'],check=True)
 # Chapter navigation and the same section-number index also work without images.
 # Keep text equivalents for details that are otherwise only visible in diagrams.
-tx=E
+tx=E.replace("@reader", READERS["text"])
 for symbol,description in {
     'cpr':'For adult compressions, straighten your arms and keep your shoulders above your hands.',
-    'recovery':'Support the head on the upper hand, bend the upper knee to prevent rolling and keep the airway open.',
+    'recovery':'For someone breathing normally without suspected trauma, support the head, bend the upper knee and keep the airway open. Monitor breathing.',
     'fallout':'In a block of flats, the central part of a middle floor or a cellar usually offers more shielding than a room beside windows or directly under the roof.',
 }.items():
     tx=tx.replace(F[symbol],'<p>'+description+'</p>')
-tx=re.sub(r'<div class="ph">.*?</div>|<svg.*?</svg>|<figcaption>.*?</figcaption>','',tx,flags=re.S)
-tx=tx.replace('This guide is one file.', 'This edition omits photos and drawings. Use section numbers to find the corresponding instructions in the illustrated editions.')
-tx=tx.replace('Three ways to find things:', 'Use this file’s directory and index, or the Find command in your reader.')
-tx=re.sub(r'<li><strong>Search</strong>.*?</li>', '',tx)
+tx=re.sub(r'<div class="ph">.*?</div>|<svg.*?</svg>','',tx,flags=re.S)
+
+
+
 tx=tx.replace('In digital editions the source names link to further reading when connected.', 'Source addresses follow each title.')
 tx=re.sub(r'<a href="(https://[^"]+)">([^<]+)</a>',r'\2 (\1)',tx)
-tx=('<h1>Without Civilisation</h1><p>Safety revision 2 · 29 December 2026</p>'
+tx=(f'<h1>Without Civilisation</h1><p>{EDITION}<br>AI-assisted. No professional sign-off (27.1).</p>'
     '<p>Emergency in Finland and the EU — call 112. See 1.4 to 1.15 for quick cards.</p>'
     '<h1>Directory</h1>'+toc(False)+tx+ex)
 open(f'{work}/t.html','w').write(page('',tx,''))

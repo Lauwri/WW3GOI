@@ -1,32 +1,50 @@
 WITHOUT CIVILISATION
-Safety revision 2 of 29 December 2026 for Finland and Northern Europe
+Revision 3 · 29 December 2026 · Finland and Northern Europe
 
-Emergency in Finland and the EU — call 112. Give your location first.
+EMERGENCY IN FINLAND AND THE EU — CALL 112. Give your location.
+Follow emergency dispatch and local authorities.
+
+REPLACE EARLIER COPIES, including printed cards. Earlier editions contain
+conflicting emergency instructions. The previous CPR table could delay
+breaths. Revision 3 corrects this and other safety issues. If you shared
+an earlier copy, send this replacement to the same readers.
+
+AI-assisted reference. No professional medical, veterinary, botanical or
+engineering sign-off. The species notes cannot identify safe food.
+Photographs are withheld pending identification and licence review.
+Numbers and examples need local checks. Read sections 1.1 and 27.1.
 
 survival-guide-quick-cards-A4.pdf
-    Print these four pages first. Pages 1 to 3 contain 12 quick cards.
-    Fill in the household details on page 4 and store the copy privately.
+    Print all four pages. Pages 1–3 contain 12 emergency cards and the
+    public warning. Page 4 is for private household information. Keep a
+    separate blank copy for sharing. Replace all earlier pages together.
 
 survival-guide.html
-    Open locally in a web browser. Search, directory, index, photos,
-    dark mode and printing work offline. Source links require internet.
+    Open locally in a browser. Use Search, Contents or Index. Try
+    “unconscious”, “myrkytys” or “4.3”. Confirm the heading. Search can
+    miss words. Checklist items have changed, so check supplies again.
+    Browser settings may prevent saving. The guide works offline.
+    External source links require a connection.
 
 survival-guide-print-A4.pdf
-    Full A4 guide for printing or reading on screen. Use the directory
-    and index for page numbers. Quick cards are in chapter 1.
+    Full book. Use the directory and page index. Record changes and local
+    checks on page 2. The handout is available separately.
 
 survival-guide-ereader.epub
-    For e-readers and book apps. On iPhone and iPad, use Books or the
-    PDF if the Files preview does not support interactive HTML search.
+    Use your reader’s contents, search and section index.
 
 survival-guide-text-only.txt
-    UTF-8 plain text with a directory and an A to Z index by section.
-    Photographs and drawings are omitted.
+    UTF-8. Includes the directory, text descriptions and section index.
 
-Extract the ZIP before use. Replace earlier copies together, including
-printed cards. Keep two independent copies and test them offline yearly.
+SHA256SUMS
+    The manifest covers this readme and all five reading formats.
+    Extract the whole ZIP. In the extracted folder check with
+    shasum -a 256 -c SHA256SUMS on macOS, or sha256sum -c SHA256SUMS on
+    Linux. Compare against a separately retained master. Test opening the
+    files offline after copying, after changes and at least once a year.
+    Keep independent backups. Do not copy over your only working copy.
 
-AI-assisted guide without professional clinical, veterinary, botanical
-or engineering review. Follow local authorities and emergency dispatch.
-Section 27.5 lists sources for the revision. The additional reference
-books suggested in section 27.2 are not included.
+Versioned source, change notes and review status
+    https://github.com/Lauwri/WW3GOI
+    Section 27.5 lists sources. The books in section 27.2 are optional
+    and are not included. Other material may have separate rights.
