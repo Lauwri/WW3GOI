@@ -127,13 +127,6 @@ for i in range(11):
     b+=PA(f'M{x+6} 84 c-14 8 -26 34 -10 42 c12 6 20 -8 10 -14',c='#a8742f',w=2.5)
 b+=T(150,116,'dry split stick, thumb-thick',13,'middle')+T(420,150,'thin curls still attached: light them from below',13,'middle')
 F['feather']=svg(600,160,b,'Feather stick')
-# bowdrill
-b=RC(120,220,330,20,'#d9b27c')+PG((300,220),(292,240),(314,240),f='#5a4326')+PA('M286 246 q16 -10 34 0z','#3b2b17','none',0)+RC(292,70,18,150,W,r=5)+RC(262,52,78,20,'#777',r=8)
-b+=PA('M120 170 Q300 226 500 150',c=W,w=7)+L((124,170),(292,146),c='#444',w=3)+L((310,142),(496,152),c='#444',w=3)
-for y in(140,146,152): b+=L((290,y),(312,y-4),c='#444',w=3)
-b+=A(400,110,480,110,c=R)+A(400,110,330,110,c=R)+T(410,98,'long even strokes',12,'middle',R)
-b+=T(350,56,'hand hold, greased hole',13)+T(280,100,'drill 2 × 20 cm',13,'end')+T(500,184,'bow, slightly flexible',13,'middle')+T(130,214,'board 1.5 to 2 cm',13)+T(330,262,'notch, 1/8 of the circle: dust collects here',13)
-F['bowdrill']=svg(640,276,b,'Bow drill')
 # firelays
 b=''
 names=['Tepee','Log cabin','Long log fire','Swedish torch','Dakota hole'];use=['quick, boiling','coals, cooking','heat all night','cook on top','wind, low light']
@@ -157,17 +150,7 @@ for x in(110,150,190,230,270): b+=L((x,50),(x,140),c=W,w=1.2)
 b+=A(10,95,150,95,c=B)
 def fish(x,y,s=1): return PA(f'M{x} {y} q{22*s} {-16*s} {44*s} 0 q{-22*s} {16*s} {-44*s} 0z M{x} {y} l{-12*s} {-9*s} v{18*s}z','#8fa9a0',INK,1.5)+C(x+36*s,y-2*s,1.5,INK)
 b+=fish(220,84)+fish(240,116)+T(180,40,'funnel: easy in, hard out',13,'middle')+T(200,164,'opening towards the shore, stones inside as weight',12,'middle')
-b+=L((520,20),(520,90),c='#444',w=2)+PG((484,86),(520,92),(560,84),(520,98),f='#eee3c8')+T(520,124,'gorge hook',13,'middle',b=1)+T(520,141,'bone or hard wood, 3 cm,',12,'middle')+T(520,156,'tied in the middle, hidden in bait',12,'middle')
-F['fishtrap']=svg(640,176,b,'Fish trap and gorge hook')
-# deadfall figure-4
-b=L((0,226),(640,226),c=G,w=3)
-b+=PG((110,214),(330,72),(352,104),(134,226),f='#a9a9a0')
-b+=L((318,226),(318,70),c=W,w=9)
-b+=L((250,170),(420,170),c='#b98049',w=8)
-b+=L((302,62),(402,166),c='#6e4524',w=8)
-b+=C(250,170,6,R,R)+T(238,196,'bait',13,'middle',R,1)
-b+=T(440,60,'1  upright post',13)+L((436,56),(324,90),c=GR,w=1)+T(440,112,'2  diagonal: holds up the weight',13)+L((436,108),(368,130),c=GR,w=1)+T(440,164,'3  trigger bar with bait, notched',13)+T(440,180,'into both the post and diagonal',13)+T(150,100,'flat stone, 5 times',12,'middle')+T(150,116,'the prey weight',12,'middle')
-F['deadfall']=svg(660,236,b,'Figure-four deadfall')
+F['fishtrap']=svg(410,176,b,'Fish trap')
 # felling
 b=L((0,250),(640,250),c=G,w=3)+RC(120,20,110,230,'#d9b27c')+PG((230,160),(230,206),(200,206),f='#fbfaf5')
 b=b.replace(PG((230,160),(230,206),(200,206),f='#fbfaf5'),PG((231,168),(231,206),(200,206),f='#fbfaf5'))

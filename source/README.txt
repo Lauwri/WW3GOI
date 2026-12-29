@@ -1,10 +1,10 @@
 WITHOUT CIVILISATION
-Safety revision of 29 December 2026 for Finland and Northern Europe
+Safety revision 2 of 29 December 2026 for Finland and Northern Europe
 
 Emergency in Finland and the EU — call 112. Give your location first.
 
 survival-guide-quick-cards-A4.pdf
-    Print these four pages first. Pages 1 to 3 contain 11 quick cards.
+    Print these four pages first. Pages 1 to 3 contain 12 quick cards.
     Fill in the household details on page 4 and store the copy privately.
 
 survival-guide.html

@@ -118,7 +118,7 @@ def card_link(s):
     title=s["h"].removeprefix("Quick card: ")
     return f'<a href="#{s["id"]}">{esc(title[:1].upper()+title[1:])}</a>'
 now='<div class="now">'+''.join(map(card_link,cards))+'</div>'
-cover=f'<div class="cover" id="top"><h1>{TITLE}</h1><p>{SUB}. For Finland and Northern Europe. Safety revision · 29 December 2026.</p><h2>Emergency now?</h2><p>Call <strong>112</strong> for immediate danger. Give your location first.</p>{now}</div>'
+cover=f'<div class="cover" id="top"><h1>{TITLE}</h1><p>{SUB}. For Finland and Northern Europe. Safety revision 2 · 29 December 2026.</p><h2>Emergency now?</h2><p>Call <strong>112</strong> for immediate danger. Give your location first.</p>{now}</div>'
 dirh=f'<section class="ch" id="directory"><h1>Directory</h1><nav aria-label="Directory">{toc(False)}</nav></section>'
 ixs=f'<section class="ch" id="index"><h1>Index A to Z</h1><p>Numbers are section numbers. Finnish and Latin names of plants, mushrooms and animals are included.</p>{ixh}</section>'
 css=open('style.css').read();js=open('app.js').read()
@@ -135,7 +135,12 @@ if 'html' in sys.argv: sys.exit()
 # print edition
 pcss=open('print.css').read()
 strip=lambda h:re.sub(r'<ul class="mini">.*?</ul>','',re.sub(r'<p class="az">.*?</p>','',h),flags=re.S)
-pc=f'<div class="cover"><h1>{TITLE}</h1><p class="sub">{SUB}</p><p>Printed edition. For Finland and Northern Europe.<br>Safety revision · 29 December 2026</p><p class="em">Emergency in Finland and the EU — call 112. Quick cards begin on page <a class="pg" href="#s1-4"></a>.</p></div>'
+pc=f'<div class="cover"><h1>{TITLE}</h1><p class="sub">{SUB}</p><p>Printed edition. For Finland and Northern Europe.<br>Safety revision 2 · 29 December 2026</p><p class="em">Emergency in Finland and the EU — call 112. Quick cards begin on page <a class="pg" href="#s1-4"></a>.</p></div>'
+# Inside front cover of the printed edition: a form to fill in by hand.
+rule=lambda label:f'<p class="line">{label}</p>'
+pc+=('<div class="log"><h2>Hand-corrected edition and local verification log</h2>'
+    +''.join(map(rule,['Date printed','Verified by (medical)','Verified by (plants and mushrooms)','Verified by (local conditions)','Local emergency meeting point','Local water source']))
+    +'<h3>Corrections applied (date, section, change, initials)</h3>'+rule('')*14+'</div>')
 P=page(f'<style>{pcss}</style>',pc+dirh+strip(body)+strip(ixs).replace('Numbers are section numbers.','Numbers are page numbers.'),'')
 from weasyprint import HTML
 HTML(string=P).write_pdf(f'{out}/survival-guide-print-A4.pdf',jpeg_quality=70,optimize_images=False)
@@ -162,8 +167,8 @@ tx=tx.replace('Three ways to find things:', 'Use this file’s directory and ind
 tx=re.sub(r'<li><strong>Search</strong>.*?</li>', '',tx)
 tx=tx.replace('In digital editions the source names link to further reading when connected.', 'Source addresses follow each title.')
 tx=re.sub(r'<a href="(https://[^"]+)">([^<]+)</a>',r'\2 (\1)',tx)
-tx=('<h1>Without Civilisation</h1><p>Safety revision · 29 December 2026</p>'
-    '<p>Emergency in Finland and the EU — call 112. See 1.4 to 1.14 for quick cards.</p>'
+tx=('<h1>Without Civilisation</h1><p>Safety revision 2 · 29 December 2026</p>'
+    '<p>Emergency in Finland and the EU — call 112. See 1.4 to 1.15 for quick cards.</p>'
     '<h1>Directory</h1>'+toc(False)+tx+ex)
 open(f'{work}/t.html','w').write(page('',tx,''))
 subprocess.run(['pandoc',f'{work}/t.html','-f','html-smart','-t','plain','--columns=78','-o',f'{out}/survival-guide-text-only.txt'],check=True)

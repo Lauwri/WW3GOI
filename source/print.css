@@ -36,3 +36,6 @@ figure{margin:3mm 0;break-inside:avoid}figure svg{width:125mm;height:auto;displa
 #s13-10,#s24-9,#s7-9,#s20-4{break-inside:avoid}
 #community,#tools,#skills{line-height:1.34}
 #community h2,#tools h2,#skills h2{margin-top:4mm}
+.log{break-before:page;border:1.2pt solid #1f4a3c;padding:4mm 6mm 8mm}.log h2{margin-top:0}.log h3{margin-top:8mm}
+.log .line{border-bottom:.5pt solid #444;margin:0;padding-top:4mm;height:7mm}
+#s1-5 table{margin:1.5mm 0}

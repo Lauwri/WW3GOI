@@ -1,8 +1,8 @@
 Without Civilisation
 
-Safety revision · 29 December 2026
+Safety revision 2 · 29 December 2026
 
-Emergency in Finland and the EU — call 112. See 1.4 to 1.14 for quick cards.
+Emergency in Finland and the EU — call 112. See 1.4 to 1.15 for quick cards.
 
 Directory
 
@@ -24,6 +24,7 @@ Start
 - 1.12 Quick card: chemical release
 - 1.13 Quick card: building fire
 - 1.14 Quick card: carbon monoxide
+- 1.15 Quick card: through the ice or into cold water
 
 2 Core wilderness priorities
 
@@ -131,7 +132,7 @@ Shelter, water, fire and food
 - 10.1 Fire safety and permission
 - 10.2 What fire needs
 - 10.3 Ways to light
-- 10.4 Friction fire: bow drill
+- 10.4 Friction fire
 - 10.5 Fire lays
 - 10.6 Fire in rain, wind and snow
 - 10.7 Which wood
@@ -145,7 +146,7 @@ Shelter, water, fire and food
 - 11.3 The foraging year in Finland
 - 11.4 Fishing
 - 11.5 Hunting and small game
-- 11.6 Emergency trapping
+- 11.6 Trapping: law and reality
 - 11.7 Insects, shellfish, eggs and other small food
 - 11.8 Trees as food
 - 11.9 Lichen, seaweed and water plants
@@ -406,8 +407,9 @@ Do not delay first aid to finish the list.
 2.  If trained, pack a deep groin or armpit wound and hold pressure. Never
     pack a chest or belly wound.
 3.  For life-threatening arm or leg bleeding that pressure cannot stop, apply
-    a tourniquet 5 to 7 cm above the wound, clear of joints. Tighten until
-    bleeding stops.
+    a tourniquet 5 to 7 cm above the wound, clear of joints, pockets and thick
+    seams. Tighten until bleeding stops completely. If it only slows, tighten
+    more.
 4.  Record the time. Never loosen it yourself. Keep warm and arrange urgent
     evacuation (4.3).
 
@@ -416,15 +418,23 @@ Do not delay first aid to finish the list.
 1.  No response to voice and gentle touch? Call 112 on speaker. Send someone
     for an AED. Open the airway. Check normal breathing for up to 10 seconds.
     Gasping is abnormal.
-2.  If breathing is absent or abnormal, start CPR. Give 5 breaths first for a
-    child, infant or drowning casualty. For other adults begin with
-    compressions.
-3.  30 pushes, 2 breaths. Press the centre of the chest 100 to 120 times a
-    minute. Let it rise fully. Adults 5 to 6 cm. Children and infants one
-    third of chest depth, about 5 cm and 4 cm respectively.
+
+2.  If breathing is absent or abnormal, start CPR. Find the right row.
+
+      Who                  Start with   Then repeat
+      -------------------- ------------ ---------------------------------------------------------------
+      ADULT, not drowned   30 pushes    30 pushes, 2 breaths. Pushes only if you cannot give breaths.
+      CHILD or BABY        5 breaths    30 pushes, 2 breaths
+      DROWNED, any age     5 breaths    30 pushes, 2 breaths
+
+3.  Press the centre of the chest 100 to 120 times a minute. Let it rise
+    fully. Adults 5 to 6 cm. Children and infants one third of chest depth,
+    about 5 cm and 4 cm respectively.
+
 4.  Lift the chin and tilt the head back gently. Keep an infant's head
     neutral. Give each breath over 1 second so the chest rises. If breaths are
     impossible, keep pressing.
+
 5.  Switch on the AED as soon as it arrives and follow its prompts. Continue
     until normal breathing or purposeful response, help takes over or tells
     you to stop, or you cannot safely continue (4.4). At birth see 6.3.
@@ -450,10 +460,11 @@ Do not delay first aid to finish the list.
 1.  Shelter from wind and insulate underneath. Replace wet clothes under
     cover. Wrap in dry layers, then a windproof cover. Cover the head and keep
     the face clear.
-2.  Shivering and fully alert? Give warm sweet drinks if swallowing normally.
-    Rest and monitor.
-3.  Confused, drowsy or no longer shivering despite cold? Call 112. Keep flat,
-    handle gently, warm the trunk through cloth. Give nothing by mouth.
+2.  Shivering, fully alert and able to hold the cup and swallow normally? Give
+    warm sweet drinks without alcohol or caffeine. Rest and monitor.
+3.  Confused, drowsy, slurring, vomiting or no longer shivering despite cold?
+    Call 112. Keep flat, handle gently, warm the trunk through cloth. Give
+    nothing by mouth.
 4.  Unresponsive? Call 112 on speaker. Breathing may be very slow in severe
     cold. Check carefully for up to a minute. If not breathing normally, start
     CPR (1.5, 4.11).
@@ -537,6 +548,22 @@ Do not delay first aid to finish the list.
     assessment even if you feel better.
 3.  Stay out until emergency services declare it safe. Never go back for
     belongings or try to rescue someone inside without trained help.
+
+1.15 Quick card: through the ice or into cold water
+
+1.  First minute: control your breathing. Cold shock makes you gasp. Keep your
+    mouth above water, hold on or float until it eases.
+2.  Next 10 minutes: get out while your hands work. Turn back the way you
+    came. Kick flat, pull with ice picks, slide onto the ice and roll away. Do
+    not stand up.
+3.  Cannot get out? Rest your arms on the ice, keep still and shout.
+    Hypothermia usually takes about an hour to cause unconsciousness,
+    sometimes much less. Do not give up.
+4.  Helping? Call 112. Stay off weak ice. Lie down and reach with a pole, rope
+    or ladder.
+5.  Afterwards keep them lying flat and handle gently. Out of the wind, remove
+    wet clothes, then dry insulation and a windproof layer (1.7). Not
+    breathing normally? 5 breaths, then CPR (1.5).
 
 2 Core wilderness priorities
 
@@ -675,8 +702,8 @@ almost every list. Start there.
 3.4 Layers of preparedness
 
   Level            Goal                              Content
-  ---------------- --------------------------------- ------------------------------------------------------------------------------------------------------------------------------------
-  72 hours         Manage at home with no services   Water 2 to 3 l per person a day for drinking and cooking plus washing water, food without cooking, light, radio, medicines, warmth
+  ---------------- --------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------
+  72 hours         Manage at home with no services   Water 9 l per person (3 l a day for drinking and cooking), plus 6 to 9 l for basic washing, food without cooking, light, radio, medicines, warmth
   2 to 4 weeks     Wait for repairs                  Stove and fuel, toilet solution, hygiene, more staples, cash
   3 to 12 months   Bridge to a harvest               Bulk grain, peas, oil, salt, seed, tools, wood
   Years            Produce                           Land, water, livestock, skills, community
@@ -688,6 +715,13 @@ Evacuation bag for each person: documents, cash, medicines, water, food for 2
 days, warm clothes, sleeping bag, torch, radio, charger, hygiene, copy of this
 guide. Total under one fifth of body weight. Agree two meeting places and one
 contact person outside your area.
+
+Why 2 days of food in the bag and 3 days at home? The home layer stays on the
+shelf. The bag is limited to what you can carry on foot to a reception centre
+or vehicle, so pack about 48 hours of high-calorie food that needs no cooking.
+
+For what to do in the first hours of a winter power cut, by type of home, see
+section 8.8.
 
 3.5 Group roles and drills
 
@@ -786,16 +820,21 @@ Tourniquet steps
 
 - Place it 5 to 7 cm above the wound, never over a knee or elbow. If you
   cannot see the wound, place it as high on the limb as possible.
+- Clear the limb first. Never tighten over a full pocket, keys or a thick
+  seam. Move or cut the clothing away if you safely can.
 - Factory-made tourniquets work better than improvised ones. To improvise use
   a band at least 4 cm wide and a strong rod. Never use wire, cord or a thin
   belt.
-- Twist until the bleeding stops and the pulse beyond it is gone. Tie the rod
-  down. Write the time.
-- Still bleeding? Tighten, or put a second one just above the first.
+- Twist until the bleeding stops completely and the pulse beyond it is gone. A
+  half-tight tourniquet blocks only the veins and can make bleeding worse. Tie
+  the rod down.
+- Bleeding only slower or darker? Tighten more, or put a second one directly
+  above the first.
+- Write the exact time, for example T 14:32, on the forehead or on tape.
 
-Leave the tourniquet tight and visible. Only a healthcare professional should
-release it. Record the time and arrange urgent evacuation even if bleeding
-stops.
+Leave the tourniquet tight and visible. Never loosen it in the field. Only a
+healthcare professional should release it. Record the time and arrange urgent
+evacuation even if bleeding stops.
 
 Nosebleed: sit, lean forward, pinch the soft part of the nose for 10 to 15
 minutes without checking.
@@ -810,20 +849,24 @@ absent or abnormal. For severe hypothermia see 4.11. For birth see 6.3.
 For adult compressions, straighten your arms and keep your shoulders above
 your hands.
 
-               Adult                 Child 1 year to puberty              Baby under 1 year
-  ------------ --------------------- ------------------------------------ ------------------------------------------------------------------------------
-  Where        Centre of chest       Centre of chest, one or two hands    Centre of chest, two thumbs with hands around the chest, or heel of one hand
-  Depth        5 to 6 cm             One third of the chest, about 5 cm   One third of the chest, about 4 cm
-  Speed        100 to 120 a minute   Same                                 Same
-  Start with   30 pushes             5 breaths                            5 breaths
-  Rhythm       30 to 2               30 to 2 for lay rescuers             Same as child
+               Adult                           Child 1 year to puberty                  Baby under 1 year
+  ------------ ------------------------------- ---------------------------------------- ------------------------------------------------------------------------------
+  Where        Centre of chest                 Centre of chest, one or two hands        Centre of chest, two thumbs with hands around the chest, or heel of one hand
+  Depth        5 to 6 cm                       One third of the chest, about 5 cm       One third of the chest, about 4 cm
+  Speed        100 to 120 a minute             Same                                     Same
+  Start with   30 pushes. Drowned: 5 breaths   5 breaths                                5 breaths
+  Rhythm       30 to 2                         30 to 2. Two trained rescuers: 15 to 2   Same as child
 
 - Breaths: tilt the head back, lift the chin, pinch the nose, blow for 1
   second until the chest rises. For a baby keep the head level and cover mouth
   and nose with your mouth.
+- No breaths? For an adult who has not drowned, pushes alone are fine if you
+  are untrained or cannot give breaths. Children and drowned people need
+  breaths, but pushes alone are better than nothing.
 - Defibrillator (AED): switch on and obey the voice. Dry the chest first.
 - Drowning: reach or throw, do not swim out if untrained. On land give 5
-  breaths, then 30 to 2.
+  breaths first at any age, then 30 to 2. For ice and cold water see section
+  1.15.
 - Continue CPR until normal breathing or purposeful response returns,
   professionals take over or tell you to stop, or you can no longer continue
   safely. Recheck normal breathing if the person responds. Resume if needed.
@@ -927,9 +970,11 @@ they cannot use it.
     above and below. Use sticks, rolled mat, magazines, or the other leg.
 4.  Check circulation again, and every 30 minutes. Loosen if cold, blue or
     numb.
-5.  If the limb is badly bent and cold or without pulse and help is far away,
-    pull gently and steadily along its length once to straighten it, then
-    splint.
+5.  Straighten a bent limb only if all of this is true: it is cold and pale or
+    blue, it has no pulse beyond the injury, and professional care is more
+    than 1 to 2 hours away. Ask 112 for advice if you can. Pull gently and
+    steadily along its length once. Stop at resistance or a sharp rise in
+    pain. Then splint it as it lies.
 
 - Healing times: finger 3 to 4 weeks, wrist or arm 6 weeks, lower leg 12 weeks
   or more. Move the free joints daily.
@@ -975,10 +1020,14 @@ plastic. Knees bent, no food.
 Body temperature under 35 °C. It happens also at +10 °C in rain and wind.
 
   Stage                 Signs                                        Treatment
-  --------------------- -------------------------------------------- ----------------------------------------------------------------------------------------------------------------------
-  Mild (35 to 32)       Shivers, awake, clumsy, mumbles              Dry clothes, insulation, warm sweet drinks, food. Rest at least 30 min, then gentle movement if improving.
+  --------------------- -------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------
+  Mild (35 to 32)       Shivers, awake, clumsy, mumbles              Dry clothes, insulation. Warm sweet drinks and food after the swallow check below. Rest at least 30 min, then gentle movement if improving.
   Moderate (32 to 28)   Shivering slows or stops, drowsy, confused   Keep flat, handle gently. Vapour barrier and insulation. Heat to chest, back and armpits. Nothing by mouth.
   Severe (under 28)     Unresponsive                                 As above. Call 112. Check carefully for normal breathing for up to a minute. If absent or abnormal, start CPR (4.4).
+
+Swallow check. Give warm, sweet drinks without alcohol or caffeine only to
+someone who is fully alert, shivering and able to hold the cup and swallow
+normally. Nothing by mouth if drowsy, confused, slurring or vomiting.
 
 Hypothermia wrap from the ground up: tarp, thick mat or spruce branches,
 sleeping bag, foil or plastic, dry person with hat and warm bottles wrapped in
@@ -1001,7 +1050,8 @@ Frostbite: hard, waxy, white or grey, no feeling.
 - When safe: water bath at 37 to 39 °C for about 30 minutes, until red or
   purple and soft. Test the water with an uninjured hand for 30 seconds. Never
   use fire or a stove.
-- It hurts a lot. Ibuprofen helps (dose in 5.6).
+- It hurts a lot. Ibuprofen helps, but not with bleeding, shock or dehydration
+  (dose and bans in section 5.6).
 - Air dry, gauze between fingers and toes, raise, do not walk on it. Leave
   blisters. Dead tissue separates itself over weeks. Do not cut early.
 
@@ -1188,12 +1238,17 @@ washing, and one carer per patient.
 5.6 Common medicines and dose limits
 
   Medicine                                            Adult dose                                                          Maximum in 24 h             Do not use
-  --------------------------------------------------- ------------------------------------------------------------------- --------------------------- ----------------------------------------------------------------------------------------------------------------
+  --------------------------------------------------- ------------------------------------------------------------------- --------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------
   Finnish Panadol 500 mg tablets, adults over 50 kg   500 to 1,000 mg up to 3 times, at least 4 hours apart               3,000 mg from all sources   Check with a professional first for low weight, frailty, malnutrition, heavy drinking, liver or kidney disease
-  Ibuprofen                                           200 to 400 mg up to 3 times, with food                              1,200 mg                    Stomach ulcer, kidney disease, dehydration, late pregnancy, asthma made worse by it
-  Aspirin                                             Only on dispatcher or clinician advice for suspected heart attack                               Under 16 years, bleeding
+  Ibuprofen                                           200 to 400 mg up to 3 times, with food                              1,200 mg                    Suspected internal or serious external bleeding, shock, stomach ulcer, kidney disease, dehydration, late pregnancy, asthma made worse by it
+  Aspirin                                             Only on dispatcher or clinician advice for suspected heart attack                               Under 16 years, bleeding, stomach ulcer
   Loperamide                                          4 mg, then 2 mg after each loose stool                              12 mg                       Children, fever, blood in stool
   Cetirizine                                          10 mg once                                                          10 mg                       Severe kidney disease
+
+Do NOT give ibuprofen or aspirin to anyone with suspected internal or serious
+external bleeding, shock, severe dehydration, kidney disease or a stomach
+ulcer. Where bleeding is a risk, use paracetamol within its dose limit. For a
+suspected heart attack follow the dispatcher's advice on aspirin.
 
 Read the exact pack. Children's paracetamol dosing depends on weight, strength
 and formulation. The Finnish Panadol 500 mg tablet label uses weight bands
@@ -1270,6 +1325,18 @@ ration prescriptions on your own.
 - Keep insulin according to its own label. Protect from heat and freezing.
   Record the date opened, storage limit and backup refrigeration plan.
 
+- Three-month reserve. In Finland Kela reimburses at most 100 days or 14 weeks
+  of a medicine at one time, and about one month of a medicine costing over
+  1,000 € a pack. Ask your doctor or pharmacist how to keep a reserve within
+  these limits, and use the oldest first.
+
+- Winter evacuation. Insulin and adrenaline injectors are ruined by freezing
+  and harmed by heat. Carry them in an insulated pouch in an inner pocket
+  between clothing layers, not against bare skin or a heat pack, and never in
+  a cold car. Many other liquid medicines must not freeze either, so check
+  each pack. Replace anything that has frozen, even if it looks normal after
+  thawing.
+
 - Type 2 diabetes and blood pressure often improve with weight loss, walking
   and less salt. Measure and record.
 
@@ -1282,15 +1349,23 @@ Mild help only. They never replace treatment for serious illness. Try one at a
 time in small amounts, and avoid them in pregnancy and for small children.
 
   Plant                         Traditional use                                      Caution
-  ----------------------------- ---------------------------------------------------- -----------------------------------------------------
+  ----------------------------- ---------------------------------------------------- --------------------------------------------------------------
   Greater plantain leaf         Insect bites on intact skin only                     Wash first
-  Yarrow                        Traditional seasoning                                Allergy to daisies. Lookalikes are deadly, see 12.4
+  Yarrow                        Traditional seasoning                                Allergy to daisies. Lookalikes are deadly, see the box below
   Willow bark tea               Pain and fever, like weak aspirin                    Same bans as aspirin, not under 16
   Spruce resin salve            Traditional skin salve. Keep away from broken skin   Allergy possible. Flammable when melting
   Sphagnum moss, dried          Absorbent padding                                    Keep away from wounds
   Thyme or honey in hot water   Cough                                                No honey under 1 year
   Bilberry, dried               Mild diarrhoea                                       Fluids are still the treatment
   Chamomile, lemon balm         Sleep, stomach                                       Daisy allergy
+
+STOP: yarrow lookalikes. Beginners can confuse yarrow (Achillea millefolium)
+with deadly hemlock (Conium maculatum) or water hemlock (Cicuta virosa).
+Yarrow has very finely cut feathery leaves with a spicy smell, a tough,
+slightly hairy stem that is not hollow, and dense flat clusters of tiny
+daisy-type flowers whose stalks branch at different heights. Hemlock flowers
+sit on umbrella spokes that start from one point, on a smooth hollow stem.
+Every mark must fit. When in doubt, do not pick (12.2, 12.4).
 
 5.11 Nursing a sick person
 
@@ -1646,6 +1721,25 @@ socks against ticks.
     carbon monoxide and smoke alarms are worth their price.
 6.  Candles in a deep metal dish or lantern, never unattended.
 
+First six hours, by type of home
+
+  Home                                            What fails                                                  Do in the first 6 hours                                                                                                                       When to drain or leave
+  ----------------------------------------------- ----------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------
+  Block of flats (kerrostalo)                     District heating (kaukolämpö) circulation and water pumps   Close inner doors and make one warm room. Fill containers with cold water while pressure lasts. Cover windows with blankets or bubble wrap.   Leave when authorities advise it. Plan to leave near +10 °C indoors, earlier with babies, older or ill people.
+  Detached house, heat pump or electric heating   All heating, and the pump of an own well                    Light the stove or fireplace only with the damper open and a CO alarm working. Keep fridge and freezer shut.                                  Drain before pipes near outer walls approach 0 °C: shut the main valve, open the highest and lowest taps.
+  Row house (rivitalo)                            Shared heat exchanger or pumps                              Contact the housing company (taloyhtiö) and agree who shuts off and drains what. No camping stoves indoors.                                   As a detached house for pipes, as a block of flats for people.
+
+- Do not use hot tap water in a district-heated building during a power cut.
+  The control valve can stick open and the water may be close to boiling.
+- Do not let water run into the drain or flush. Sewage pumps may have stopped
+  and it can flood back. Catch drained water in buckets.
+- In hard frost a wooden house can fall to +10 °C in under a day and a
+  concrete block in about one and a half to two days. The +10 °C limit is a
+  planning figure, not an official one.
+- Water-filled heating pipes and the water heater need their own draining.
+  Switch the heater off first and ask a professional in advance how yours is
+  done.
+
 8.9 A permanent small house
 
 - Site: dry, slope to the south, 1 m above the highest known flood, close to a
@@ -1681,6 +1775,10 @@ socks against ticks.
   Drinking, cooking and basic hygiene                                            15
   Washing clothes and a small garden                                             30 or more
   Hen 0.3, sheep or goat 5 to 8, pig 10, horse 30 to 50, milking cow 60 to 100   per animal
+
+Planning figure used in this guide: 3 litres per person per day for drinking
+and cooking, with washing water on top. That is 9 l for 3 days, 21 l for a
+week and 42 l for two weeks.
 
 Drink when you are thirsty and before you feel weak. Do not save the water in
 the bottle: ration sweat, not water. Pale yellow urine means enough. Without
@@ -1782,13 +1880,17 @@ viruses. Boil or disinfect after filtering. Protect wet hollow-fibre filters
 from frost and replace if freezing may have damaged them.
 
   Method                   Bacteria   Viruses   Giardia   Cryptosporidium     Chemicals
-  ------------------------ ---------- --------- --------- ------------------- ------------
+  ------------------------ ---------- --------- --------- ------------------- ---------------------
   Boiling                  yes        yes       yes       yes                 no
   Chlorine                 yes        yes       partly    no                  no
   Chlorine dioxide         yes        yes       yes       product-dependent   no
   Absolute 0.2 µm filter   yes        no        yes       yes                 no
   Activated carbon         no         no        no        no                  partly
-  Distilling               yes        yes       yes       yes                 unreliable
+  Distilling               yes        yes       yes       yes                 no (homemade still)
+
+A proper distiller removes salts and metals. A homemade still cannot safely
+remove fuel, solvents or pesticides, because some of them evaporate and
+condense with the steam.
 
 Distilling salt water free of other suspected contaminants: boil in a pot with
 a lid upside down and a cup hanging beneath the handle, or lead the steam
@@ -1825,17 +1927,26 @@ before drinking.
 
 Food-grade canisters, washed, rinsed with 0.05 % chlorine, filled to the brim,
 dark and cool, with the date. Change tap water every 6 months. Store at least
-20 litres per person at home. A clean bath tub, bins with food bags and the
-water heater are reserves when a cut is announced. Take water with a clean
-ladle or a tap, never with hands.
+21 litres per person at home for a week (3 litres a day), and 42 litres for
+two weeks. A clean bath tub, bins with food bags and the water heater are
+reserves when a cut is announced. Take water with a clean ladle or a tap,
+never with hands.
 
 10 Firecraft
 
 10.1 Fire safety and permission
 
-In Finland an open fire needs the landowner's permission, and is forbidden
-during a forest or grass fire warning. In an emergency saving life comes
-first, but a forest fire can kill you.
+In Finland an open fire needs the landowner's permission. Open fires are
+forbidden while a wildfire warning (maastopalovaroitus) from the Finnish
+Meteorological Institute is in force, at every warning level. This includes
+campfires and disposable grills. Since 2024 it has replaced the separate
+forest fire warning (metsäpalovaroitus) and grass fire warning
+(ruohikkopalovaroitus). Only a built fireplace from which fire cannot spread
+through the ground or by sparks, for example one with a flue and spark guard,
+may still be used, with extra care. Follow any stricter order from the local
+rescue authority.
+
+In an emergency saving life comes first, but a forest fire can kill you.
 
 - Bare mineral soil or stone, 3 m clear, never on peat, roots or dry moss.
   Peat burns underground for weeks.
@@ -1884,21 +1995,11 @@ Tinder fungus (Fomes fomentarius, on birch): the brown felt layer under the
 hard crust, dried and scraped, catches a spark and glows for hours. It was
 used to carry fire.
 
-10.4 Friction fire: bow drill
+10.4 Friction fire
 
-Learn it at home. In wet cold it seldom works for a beginner.
-
-1.  Board and drill of dry soft wood without resin: aspen, willow, lime,
-    juniper, or dry spruce. A thumbnail should leave a mark. Board 1.5 to 2 cm
-    thick, drill 20 cm long and 2 cm thick.
-2.  Burn in a hole near the edge, then cut a notch, one eighth of the circle,
-    to its centre.
-3.  Bow as long as your arm, slightly flexible, cord twisted once around the
-    drill. Hand hold of hard wood or stone, with fat or soap in its hole.
-4.  Foot on the board, wrist locked to the shin. Long even strokes. When it
-    smokes, speed and pressure up for 20 strokes.
-5.  The dark dust in the notch should smoke by itself. Give it a minute, tip
-    it into a nest of dry grass, blow gently and long until it flames.
+Friction fire in damp, cold boreal conditions is extremely difficult even for
+experts. Carry several other ways to light a fire (ferro rod, storm matches,
+lighters) in waterproof storage instead (10.3).
 
 10.5 Fire lays
 
@@ -1997,12 +2098,13 @@ of berries.
 
 11.2 The law and everyman's rights
 
-In Finland anyone may pick wild berries, mushrooms and unprotected flowers on
-land where walking is allowed, and fish with a simple rod or through ice where
-not prohibited. You need the landowner's permission for moss, lichen, sap,
-bark, branches and trees, and permits for hunting, most fishing and trapping.
-Snares are forbidden or tightly limited in most of Europe. Sections 11.5 and
-11.6 describe methods for genuine emergencies and for learning.
+Everyman's right, in Finnish jokaisenoikeus (traditionally jokamiehenoikeus),
+is the right to roam. In Finland anyone may pick wild berries, mushrooms and
+unprotected flowers on land where walking is allowed, and fish with a simple
+rod or through ice where not prohibited. You need the landowner's permission
+for moss, lichen, sap, bark, branches and trees, and permits for hunting, most
+fishing and trapping. It does not cover lighting a fire (10.1). For trapping
+see section 11.6.
 
 11.3 The foraging year in Finland
 
@@ -2024,8 +2126,8 @@ works while you sleep.
 
 - Where: reed edges, stream mouths, drop-offs, the shade, inflow of warm or
   oxygen-rich water. When: dawn, dusk, before low pressure.
-- Hook and line: earthworm, maggot, small fish. Improvise a hook from a safety
-  pin or a 3 cm sharpened bone sliver tied in the middle (gorge).
+- Hook and line: earthworm, maggot, small fish. Store plenty of ready-made
+  hooks. A bent safety pin can replace one.
 - Set line with 5 to 20 hooks across the current. Check every 12 hours.
 - Fish trap: funnel in a tube of willow or a plastic bottle with the neck
   turned inwards. Put it in shallow water close to reeds in May.
@@ -2038,7 +2140,8 @@ loaded vehicle along the entire route. Cracks may halve capacity or reduce it
 to a quarter where they meet. Avoid spring ice, currents, narrows, reeds and
 inflows. On foot carry accessible ice picks, a throw line and dry clothes.
 Test continuously with an ice pole. If you fall through, turn back towards the
-approach, kick, pull out, roll away and seek help for cold exposure (4.11).
+approach, kick, pull out, roll away and seek help for cold exposure (1.15,
+4.11).
 
 Cleaning: kill at once by a blow to the head and cut the gills. Gut without
 breaking the green gall bladder, remove the kidney line. Eat within a day at
@@ -2080,16 +2183,16 @@ badger, fox, seal can carry trichinella: freezing, drying, salting and smoking
 do not reliably kill it in game. Do not eat polar bear or seal liver, or much
 liver from bear: too much vitamin A.
 
-11.6 Emergency trapping
+11.6 Trapping: law and reality
 
-Traps work in numbers and with knowledge of paths. Ten sets checked every
-morning may catch one small animal. Never leave traps behind.
-
-- Figure-four deadfall: three notched sticks hold a flat stone or log about 5
-  times the weight of the prey. Bait at the tip inside.
-- Baited pit or bucket trap for voles: smooth bucket sunk to its rim, with a
-  rolling stick and bait.
-- Place on fresh paths, use wood without a smell of you, funnel with sticks.
+Trapping is strictly regulated in Finland. The law limits which species, trap
+types and seasons are allowed, and set traps must be checked at least once a
+day. Snares are forbidden or tightly limited in most of Europe. Badly made
+traps cause great suffering and also catch pets and protected animals. For a
+beginner the return is very low: many sets may catch one small animal, often
+for more energy than it gives. Fishing, foraging and stored food are better
+uses of your time. If you want the skill, take the hunter's course and learn
+from a licensed trapper now.
 
 11.7 Insects, shellfish, eggs and other small food
 
@@ -2376,10 +2479,11 @@ Gyromitra esculenta, in Finnish korvasieni
 Marks: Sandy pine heaths, April to June. Brain-like folded red-brown cap, pale
 short hollow chambered stem.
 
-Effect: Deadly raw. Finnish instructions: boil twice for 5 minutes in plenty
-of water (1 part mushroom, 3 parts water), rinse between, discard the water,
-air the kitchen. About a fifth of the poison still remains and no safe amount
-is known. We advise not eating it. Never for children or pregnant women.
+Effect: Do NOT forage or prepare. Contains gyromitrin, which turns into
+monomethylhydrazine. It attacks the liver and nervous system, in severe cases
+the kidneys, and can kill. It causes cancer in test animals. Vapour from
+cooking is poisonous too. Boiling and drying leave part of the poison and no
+safe amount is known, so never try to detoxify it in an emergency.
 
 Mix-ups: True morel has pits like a honeycomb.
 
@@ -2530,12 +2634,14 @@ Yarrow WITH CARE
 
 Achillea millefolium, in Finnish siankärsämö
 
-Marks: Meadows. Leaves like feathers, very finely cut, tough stem, flat white
-clusters that are not umbrellas, spicy smell.
+Marks: Meadows. Leaves like feathers, very finely cut, tough slightly hairy
+stem that is not hollow, flat white or pink clusters that are not umbrellas,
+spicy smell.
 
 Use: Tea, seasoning. Not in pregnancy.
 
-Mix-ups: Hemlock: smooth, spotted, hollow stem.
+Mix-ups: Hemlock: smooth, spotted, hollow stem. Water hemlock: hollow stem,
+wet ground. See the warning in section 5.10.
 
 Meadowsweet WITH CARE
 
@@ -2967,44 +3073,45 @@ Reheating cannot validate a failed process.
 
 Two fruit recipes for a boiling-water canner
 
-These instructions cover US pint canning jars (473 ml) only with two-piece
+These instructions cover 473 ml canning jars (1 US pint) only with two-piece
 lids. Use sound fruit, clean hot jars, new flat lids and clean bands. Follow
 lid instructions. Use the same fruit, pack and jar size as specified here. Do
-not substitute half-litre jars.
+not substitute 500 ml jars. They are larger than the tested size, and no
+tested time for them is given here.
 
 Use step 2 for apples or step 3 for currants. Finish both recipes with steps 4
 and 5.
 
 1.  Place a rack in a deep lidded canner. Preheat the water to about 82 °C for
     hot-packed apples or 60 °C for raw-packed currants.
-2.  Apples, hot pack. Wash, peel, core and slice. For each 5 lb (2.27 kg) of
-    prepared slices add 1 US pint (473 ml) of water. Boil for 5 minutes,
+2.  Apples, hot pack. Wash, peel, core and slice. For each 2.27 kg (5 lb) of
+    prepared slices add 473 ml (1 US pint) of water. Boil for 5 minutes,
     stirring occasionally. Pack hot slices with hot cooking liquid.
-3.  For currants instead, raw pack. Wash, drain and remove stems. Put half a
-    US cup (118 ml) of water in each jar. Gently shake the raw berries down
+3.  For currants instead, raw pack. Wash, drain and remove stems. Put 118 ml
+    (half a US cup) of water in each jar. Gently shake the raw berries down
     while filling. Cover with hot water.
-4.  For either recipe leave ½ inch (13 mm) of space below the rim. Release
+4.  For either recipe leave 13 mm (½ inch) of space below the rim. Release
     trapped bubbles with a plastic utensil, recheck the space, wipe rims and
     fit lids according to instructions.
-5.  Lower upright jars onto the rack. Keep at least 1 inch (2.5 cm) of water
-    above lids, or 2 inches (5 cm) for times over 30 minutes. Cover. Start
+5.  Lower upright jars onto the rack. Keep at least 2.5 cm (1 inch) of water
+    above lids, or 5 cm (2 inches) for times over 30 minutes. Cover. Start
     timing at a vigorous boil. Maintain boiling throughout. If boiling stops,
     bring back to a boil and restart the full time.
 
-  Elevation in feet     Sliced apples   Whole currants
-  --------------------- --------------- ----------------
-  0 to 1,000            20 min          15 min
-  Over 1,000 to 3,000   25 min          20 min
-  Over 3,000 to 6,000   30 min          20 min
-  Above 6,000           35 min          25 min
+  Height above sea level           Sliced apples   Whole currants
+  -------------------------------- --------------- ----------------
+  0 to 300 m (1,000 ft)            20 min          15 min
+  Over 300 to 900 m (3,000 ft)     25 min          20 min
+  Over 900 to 1,800 m (6,000 ft)   30 min          20 min
+  Above 1,800 m                    35 min          25 min
 
-Multiply metres by 3.281 for feet. After processing, turn off heat, lift the
-lid away from you and wait 5 minutes. Lift jars upright onto a towel. Leave
-undisturbed for 12 to 24 hours. Remove bands and check seals. A sealed lid
-curves inward and does not flex. Refrigerate correctly processed but unsealed
-jars immediately or discard. Label and store sealed jars in a cool, dark, dry
-place. See the National Center for Home Food Preservation references in
-section 27.5.
+The metre limits are rounded down from the tested table, which is the safe
+direction. After processing, turn off heat, lift the lid away from you and
+wait 5 minutes. Lift jars upright onto a towel. Leave undisturbed for 12 to 24
+hours. Remove bands and check seals. A sealed lid curves inward and does not
+flex. Refrigerate correctly processed but unsealed jars immediately or
+discard. Label and store sealed jars in a cool, dark, dry place. See the
+National Center for Home Food Preservation references in section 27.5.
 
 13.8 Root cellar and grain store
 
@@ -3417,14 +3524,11 @@ paraffin in an open dish.
 
 16.9 Metal and smithing
 
-Forge: fire pot of clay or an iron brake drum, charcoal, air from a hand
-blower or bellows. Hammer 1 to 1.5 kg, a piece of railway rail as an anvil.
-Work at orange, stop at dark red.
-
-A blade from a leaf spring or old file: forge, normalise 3 times (heat until a
-magnet does not stick, cool in air), grind, heat again to the same colour,
-quench in warm oil at 50 °C, temper in an oven at about 200 °C for 2 × 1 hour
-(straw-yellow). Never heat galvanised metal: zinc smoke is poisonous.
+Do not improvise a forge from summary notes, and never indoors. Burning
+charcoal gives off carbon monoxide, and hot steel and oil start fires. Learn
+from a working smith, use full plans, and work strictly outdoors with a carbon
+monoxide alarm. Never heat galvanised metal, because zinc smoke is poisonous.
+For repairs without a forge see chapter 17.
 
 16.10 Sauna
 
@@ -3555,8 +3659,9 @@ breeding animals.
 17.9 Keeping accounts
 
 Weekly stock list: food in days per person, water, wood, medicine, fuel, seed.
-Simple columns: date, in, out, left, who. Months left = stock ÷ use per month.
-Decide on smaller rations early, when half is left, not when a tenth is left.
+Simple columns: date, in, out, left, who. Months of supply = stock ÷ use per
+month. Decide on smaller rations early, when half is left, not when a tenth is
+left.
 
 18 Energy and fuel
 
@@ -3621,8 +3726,8 @@ burn.
 
 18.5 Electricity: basics
 
-Power (W) = voltage (V) × current (A). Energy (Wh) = W × hours. Voltage =
-current × resistance.
+Power (W) = voltage (V) × current (A). Energy (Wh) = W × hours. Voltage (V) =
+current (A) × resistance (Ω).
 
 - 12 V: 100 W is 8.3 A. Short, thick cables: 2.5 mm² for 10 A over 3 m, 6 mm²
   for 20 A over 3 m, 16 mm² for 60 A.
@@ -3654,9 +3759,10 @@ power.
 
 18.7 Water and wind
 
-Water: watts ≈ 5 × flow (l/s) × height (m). Stream of 20 l/s falling 3 m: 300
-W, day and night = 7 kWh a day. The best source if you have a brook. Protect
-from ice, get rights to the water.
+Water: power (W) ≈ 5 × flow (l/s) × height of fall (m), assuming about 50 %
+efficiency for turbine and generator together. Stream of 20 l/s falling 3 m:
+300 W, day and night = 7 kWh a day. The best source if you have a brook.
+Protect from ice, get rights to the water.
 
 Wind: needs an average over 5 m/s and a mast 10 m above everything within 100
 m. On an open coast yes, in forest no. A car alternator needs gearing because
@@ -3666,10 +3772,11 @@ Muscle: a cyclist gives 50 to 100 W. Good for charging a phone or radio.
 
 18.8 Wood gas and other advanced methods
 
-A wood gas generator heats dry chips with little air, and the filtered gas
-(about 20 % carbon monoxide) runs a petrol engine. 2.5 to 3 kg of dry wood
-replaces 1 litre of petrol. It worked in Finland in the 1940s and killed many
-through poisoning. Outdoors only, with an alarm, and with proper drawings.
+Do not improvise a wood gas unit from summary notes. The gas is about 20 %
+carbon monoxide. Wood gas ran engines in Finland in the 1940s and killed many
+through poisoning. Use full engineering plans and operate strictly outdoors
+with carbon monoxide monitoring.
+
 Rapeseed oil runs old diesel engines when mixed with diesel or heated.
 
 18.9 Light and communication reserve
@@ -3864,6 +3971,19 @@ Rumours: ask who saw it himself, when, and who benefits. Write what is
 confirmed on the board, and what is not. Do not pass on the rest.
 
 21.3 Two-way radios
+
+Expect less range in Finnish forest. Handheld PMR446 (0.5 W) and handheld CB
+radios often reach under 1 to 2 km in dense wet forest or hills. The table
+shows better conditions.
+
+Do not rely on 121.5 MHz for rescue. Satellites stopped listening to it in
+2009. It remains an aviation distress and short-range homing frequency. For
+remote trips carry a registered 406 MHz beacon (PLB, or EPIRB on a boat),
+which satellites do receive.
+
+With mobile coverage the 112 Suomi app is the first tool, because it sends
+your location when you call through it. Keep the phone charged and maps saved
+offline, and carry a paper map.
 
   System                 Frequency                                                     Range                                          Licence
   ---------------------- ------------------------------------------------------------- ---------------------------------------------- -----------------------
@@ -4201,8 +4321,8 @@ hydrogen sulphide, carbon dioxide and lack of oxygen kill the rescuer.
 
 First hour. Turn off cooking appliances and irons. Store water if still safe.
 Check neighbours and backup power for medical equipment. Listen to the radio.
-Keep refrigerator and freezer doors closed. See section 8.8 for winter
-heating.
+Keep refrigerator and freezer doors closed. See section 8.8 for winter heating
+and a table by type of home.
 
 Food. Record the outage time. With doors closed, allow about 4 hours for a
 refrigerator, 48 hours for a full freezer and 24 hours for a half-full one.
@@ -4218,9 +4338,19 @@ barley, potato, kale), use leaves, fish and insects, slaughter animals that
 eat grain first and keep those that eat grass. Refeeding: a person who has
 starved over 5 to 10 days can die of a sudden large meal. Begin with about 10
 kcal per kg a day (500 to 700 kcal for an adult) in small portions of milk,
-porridge and vitamin B1, and increase over 4 to 7 days.
+porridge and vitamin B1, and increase over 4 to 7 days. Give vitamin B1 before
+the first meal and for the first 10 days.
+
+Refeeding can kill. Within about 24 to 72 hours, sometimes later, the blood
+can run dangerously low in phosphate, potassium and magnesium. If the person
+becomes confused, weak, breathless or swollen, or has an irregular heartbeat
+after eating, do not increase the food any further and get urgent medical
+care. Call 112.
 
 24.10 Earthquake, landslide, tsunami
+
+Low-probability hazard in Finland. Included for travellers and completeness.
+Prepare first for winter power cuts, hypothermia, house fires and drowning.
 
 Earthquake: down, under a table, hold on. Not in doorways. Out when the
 shaking stops, away from facades, gas off, aftershocks. Tsunami: long shaking
@@ -4389,8 +4519,8 @@ carcasses.
 26.1 Home reserve for one adult for two weeks
 
   Item                                                           Amount
-  -------------------------------------------------------------- --------------------------
-  ☐ Water, drinking and cooking                                  40 l, plus washing water
+  -------------------------------------------------------------- --------------------------------------
+  ☐ Water, drinking and cooking                                  42 l (3 l a day), plus washing water
   ☐ Rice, pasta, flakes, crispbread                              5 kg
   ☐ Beans, peas, lentils, tinned meat and fish                   3 kg
   ☐ Oil or fat                                                   0.7 l
@@ -4546,7 +4676,8 @@ battery radio for outages.
 
 Safety revision of 29 December 2026. Claude generated the original guide.
 Codex revised selected high-risk instructions against the references in
-section 27.5. Both are AI systems. No professional medical, veterinary,
+section 27.5. Both are AI systems. Revision 2 of the same day applied a
+reviewed list of patches (Claude, AI). No professional medical, veterinary,
 botanical or engineering sign-off has been obtained.
 
 - Use the quick cards for immediate lay first aid. Follow emergency dispatch
@@ -4554,6 +4685,9 @@ botanical or engineering sign-off has been obtained.
 - Estimates for yields, storage, energy and construction are planning aids.
   Individual claims outside the listed checks may be wrong. Check current
   local rules and technical instructions before use.
+- Open before printing chapter 12: no person has yet checked every photo
+  against its species for this guide. Have a local expert do it, above all for
+  the carrot family, webcaps and Amanita mushrooms.
 - Photo identifications come from volunteers. Have a qualified local expert
   check specimens. Never use these pages alone to decide what is edible.
 
@@ -4823,6 +4957,19 @@ Resuscitation Council UK basic life support
 2025 first aid guidelines
 (https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines).
 
+1.15 · Cold water and ice
+Canadian Safe Boating Council 1-10-1 principle
+(https://csbc.ca/1-10-1-principle/), Canadian Red Cross falling through ice
+(https://www.redcross.ca/blog/2019/1/what-you-need-to-know-if-you-fall-through-the-ice).
+
+4.3, 4.8 and 4.11 · Tourniquets, bent limbs and cold
+American Red Cross tourniquet
+(https://www.redcross.org/take-a-class/resources/articles/how-to-apply-a-tourniquet),
+American Red Cross wilderness first aid reference
+(https://www.redcross.org/content/dam/redcross/training-services/no-index/wilderness-remote-first-aid-erg.pdf),
+Wilderness Medical Society hypothermia guidance, AAFP summary
+(https://www.aafp.org/pubs/afp/issues/2020/1101/p571.html).
+
 1.10 and 4.14 · Poisons and bites
 HUS Poison Information Center
 (https://www.hus.fi/en/patient/hospitals-and-other-units/poison-information-center),
@@ -4870,6 +5017,17 @@ Pharmaca Fennica Panadol 500 mg tablets
 (https://www.nhs.uk/Conditions/diabetic-ketoacidosis/), Finlex 1219/2022,
 section 6 (https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2022/1219).
 
+5.6 and 5.9 · Ibuprofen, reserves and storage
+NHS ibuprofen
+(https://www.nhs.uk/medicines/ibuprofen-for-adults/who-can-and-cannot-take-ibuprofen),
+Kela three-month supply
+(https://www.kela.fi/yhteistyokumppanit-laakekorvaukset-apteekit-3-kuukauden-laakemaara),
+Kela one-month supply
+(https://www.kela.fi/yhteistyokumppanit-laakekorvaukset-apteekit-kuukauden-laakemaara),
+Anaphylaxis UK injectors in winter (https://anaphylaxis.org.uk/?p=61285), CDC
+diabetes in cold weather
+(https://www.cdc.gov/diabetes/articles/managing-diabetes-cold-weather.html).
+
 6.3–6.4 · Birth and feeding
 WHO postpartum haemorrhage recommendations 2025
 (https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage),
@@ -4884,22 +5042,40 @@ NSW government livestock bloat
 Finnish Food Authority prohibited feed materials
 (https://www.ruokavirasto.fi/elaimet/rehut/vaatimukset-rehualan-toimijoille/toimialakohtaiset-ohjeet/vaatimukset-alkutuotannon-toimijoille/kielletyt-aineet-eliot-ja-tuotteet/).
 
+8.8 · Winter power cut at home
+Turku Energia heating interruption
+(https://www.turkuenergia.fi/en/heating-interruptions/what-to-do-during-a-heating-interruption),
+hot tap water in district-heated buildings
+(https://www.sttinfo.fi/tiedote/69959259/asutko-kaukolampotalossa-muista-tama-jos-sahkokatko-tulee?publisherId=2346600),
+drains during a power cut
+(https://www.taloustaito.fi/koti/ala-valuta-vetta-viemariin-sahkokatkossa--syyna-tulvimisriski/).
+
 9.1–9.7 · Water and wells
 CDC emergency water (https://www.cdc.gov/water-emergency/about/index.html),
 CDC filter and treatment options
 (https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html),
+Purdue Extension distillation
+(https://extension.purdue.edu/extmedia/wq/wq-12.html), 72tuntia.fi home
+preparedness
+(https://72tuntia.fi/wp-content/uploads/2025/01/spek_72_tuntia_varautuminen_kotona_2025_01_21_v01.pdf),
 NIOSH confined spaces and safety
 (https://www.cdc.gov/niosh/media/pdfs/2026/08/2026-109.pdf#page=2).
 
 10.1, 11.4 and 19.5–20.3 · Outdoor hazards
 Suomi.fi wildfires
 (https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/wildfires-and-major-building-fires),
-Finnish Meteorological Institute driving on ice
-(https://en.ilmatieteenlaitos.fi/driving-on-ice), US National Weather Service
-flood safety (https://www.weather.gov/safety/flood-during), lightning safety
+Finnish Meteorological Institute wildfire warning
+(https://en.ilmatieteenlaitos.fi/press-release/3lD2sWxb79rzMVyQO7zgUb),
+Everyman's rights, Luontoon.fi
+(https://luontoon.fi/en/articles/everymans-rights), Finnish Meteorological
+Institute driving on ice (https://en.ilmatieteenlaitos.fi/driving-on-ice), US
+National Weather Service flood safety
+(https://www.weather.gov/safety/flood-during), lightning safety
 (https://www.weather.gov/safety/lightning-tips).
 
-11.1–11.7, 12.5 and 16.5–16.6 · Wild foods and crafts
+11.1–11.7, 12.3, 12.5 and 16.5–16.6 · Wild foods and crafts
+Finnish Food Authority false morel report
+(https://www.ruokavirasto.fi/en/themes/risk-assessment/risk-assessment-news/news-about-risk-assessment/report-nearly-one-fifth-of-toxin-remains-in-false-morels-despite-boiling-recommendation/),
 Finnish Food Authority broad tapeworm
 (https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/ruokamyrkytykset/ruokamyrkytyksia-aiheuttavia-loisia-ja-alkuelaimia/levea-heisimato/),
 CDC chronic wasting disease
@@ -4941,6 +5117,14 @@ post-exposure prophylaxis
 contraception
 (https://www.who.int/news-room/fact-sheets/detail/emergency-contraception).
 
+21.3 · Distress beacons
+FCC notice on the end of 121.5 MHz satellite monitoring
+(https://docs.fcc.gov/public/attachments/DA-09-33A1.pdf).
+
+24.9 · Refeeding
+Refeeding syndrome, BMJ review with NICE criteria
+(https://pmc.ncbi.nlm.nih.gov/articles/PMC2440847).
+
 24.4 and 26.3 · Iodine
 Pharmaca Fennica Jodix 130 mg (https://pharmacafennica.fi/spc/2116148),
 Suomi.fi radiation hazards
@@ -4960,6 +5144,8 @@ Numbers are section numbers. Finnish and Latin names of plants, mushrooms and
 animals are included.
 
 0–9
+
+1-10-1 rule 1.15
 
 7-10 rule 24.2
 
@@ -5417,7 +5603,11 @@ CO alarm 1.14
 
 cold frame 14.11
 
+cold shock 1.15
+
 cold smoking 13.5
+
+cold water immersion 1.15
 
 cold, treating 4.11
 
@@ -5526,8 +5716,6 @@ Daphne mezereum 12.2
 darning 16.4
 
 de-escalation 22.4
-
-deadfall 11.6
 
 deadly webcap 12.3
 
@@ -5737,8 +5925,6 @@ fever 5.6
 
 field dressing 11.5
 
-figure-four trap 11.6
-
 Filipendula ulmaria 12.4
 
 finance 17.6
@@ -5929,8 +6115,6 @@ hand tools 17.1
 
 hand washing 5.3
 
-hardening steel 16.9
-
 hardtack 13.3
 
 hare 11.5
@@ -6055,7 +6239,11 @@ ibuprofen 5.6
 
 ice fishing 11.4
 
+ice rescue 1.15
+
 ice, crossing 19.5
+
+ice, falling through 1.15
 
 ice, safety 11.4
 
@@ -6122,6 +6310,8 @@ jauhosavikka (Finnish) 12.4
 jaundice 6.4
 
 jerky 13.3
+
+jokaisenoikeus (Finnish) 11.2
 
 juniper 12.5
 
@@ -6285,6 +6475,8 @@ lynx 25.2
 
 M
 
+maastopalovaroitus (Finnish) 10.1
+
 magnifying glass 10.3
 
 maitohorsma (Finnish) 12.4
@@ -6334,6 +6526,8 @@ mesiangervo (Finnish) 12.4
 message, leaving 21.1
 
 messenger 21.5
+
+metalwork, safety 16.9
 
 mezereon 12.2
 
@@ -6815,8 +7009,6 @@ school, home 6.6
 
 Scots pine 25.1
 
-scrap metal 16.9
-
 scurvy 5.8
 
 scythe 17.2
@@ -7290,6 +7482,8 @@ wild boar 25.2
 wild garlic 12.4
 
 wild strawberry 12.5
+
+wildfire warning 10.1
 
 wildlife, conservation 25.6
 

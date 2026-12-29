@@ -11,13 +11,14 @@ css += """
 @page {
     margin: 15mm 17mm 16mm;
     @top-center {content: "WITHOUT CIVILISATION     /     FINLAND     ·     EMERGENCY 112";font: bold 9pt Arial;color:#1f4a3c}
-    @bottom-center {content: "29 December 2026     ·     Quick reference     /     " counter(page) " of 4";font:9pt Arial}
+    @bottom-center {content: "Revision 2, 29 December 2026     ·     Quick reference     /     " counter(page) " of 4";font:9pt Arial}
 }
-@page:first{@bottom-center{content:"29 December 2026     ·     Quick reference     /     1 of 4";font:9pt Arial}}
+@page:first{@bottom-center{content:"Revision 2, 29 December 2026     ·     Quick reference     /     1 of 4";font:9pt Arial}}
 body{font-size:10.4pt}
 #s26-7 tr:nth-child(9) td:last-child{text-align:right}
-.card {margin:3mm 0;padding:0 4mm 1.5mm;line-height:1.35}
-.card h2 {margin-top:2mm}
+.card {margin:2.2mm 0;padding:0 4mm 1mm;line-height:1.28}
+.card h2 {margin-top:1.5mm}
+.card td,.card th {padding:.6mm 1.6mm}
 #s1-4,#s26-7 {break-before:auto}
 #s1-8,#s1-12,#s26-7 {break-before:page}
 #s26-7 h2{margin-top:0}
@@ -31,7 +32,7 @@ def section(id):
     end = re.search(r'<div class="sec(?: card)?"|</section>', guide[start+1:]).start() + 1
     return re.sub(r'<a [^>]+>|</a>', '', guide[start:start+end])
 
-cards = ''.join(section(f's1-{n}') for n in range(4,15))
+cards = ''.join(section(f's1-{n}') for n in range(4,16))
 signal = section('s1-2').split('<p>',1)[1].split('</p>',1)[0]
 notes = f'''<div class="note"><p>{signal}</p>
 <p><strong>When calling 112</strong> give the exact location, what happened, how many people need help and whether they are breathing normally. Follow dispatcher instructions.</p>
